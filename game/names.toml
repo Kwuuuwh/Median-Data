@@ -2,7 +2,6 @@
 # shows for a name it prints in English.
 
 verbatim = [
-    " [PH] Secured",
     "$¢£¤¥฿₠₡₢₣₤₥₦₧₨₩₪₫€﹩＄￠￡￥￦₺",
     "%",
     "((!$@%!^!$@@#!))",
@@ -92,7 +91,6 @@ verbatim = [
     ";) ;) ;)",
     "@___@",
     "A",
-    "A Byte-sized Adventure",
     "A+",
     "A-",
     "A1",
@@ -175,7 +173,6 @@ verbatim = [
     "Apollodorus",
     "AppliedThanatology",
     "Ara",
-    "Arbiters of Hexis Sigil",
     "Arcade",
     "Arcadia",
     "Archwing",
@@ -187,7 +184,6 @@ verbatim = [
     "Armaros",
     "Armatus",
     "Armored",
-    "Arturos Vessel Glyph",
     "Arunasoul",
     "Arval",
     "Ascar",
@@ -241,7 +237,6 @@ verbatim = [
     "Balor",
     "Band",
     "BandOf",
-    "Banshee Threnodia Glyph",
     "Bard",
     "Barkin'",
     "Barrel",
@@ -265,7 +260,6 @@ verbatim = [
     "Bent",
     "Berehynia",
     "Berry",
-    "Berserk Crucible Honoria",
     "Beta",
     "Betty",
     "Beyond",
@@ -294,10 +288,6 @@ verbatim = [
     "Boethius",
     "Bomb",
     "Bomber",
-    "Bone Pile",
-    "Bone Pile (Large)",
-    "Bone Pile (Small)",
-    "Bone Pile (Very Large)",
     "Bones",
     "Bonobo",
     "Bonobos",
@@ -457,7 +447,6 @@ verbatim = [
     "Clacky",
     "Clang",
     "Clear",
-    "Clionadh Honoria",
     "Clip",
     "Clobber",
     "Clown",
@@ -477,11 +466,6 @@ verbatim = [
     "CominUp",
     "Command",
     "Commander",
-    "Community Citrine Glyph",
-    "Community Frost Glyph",
-    "Community Narin Glyph",
-    "Community Octavia Glyph",
-    "Community Sevagoth Glyph",
     "Completed",
     "Conand",
     "Concat",
@@ -489,9 +473,6 @@ verbatim = [
     "Config",
     "Connect",
     "Connected",
-    "Conquera Cateura Signa",
-    "Conquera Glyph X",
-    "Conquera Honoria",
     "Consciousness",
     "Consume Us",
     "Contacting Server",
@@ -612,8 +593,6 @@ verbatim = [
     "Despina",
     "Dev",
     "Dev (CY)",
-    "Devourer",
-    "Dhampyre Syandana",
     "DialUp",
     "Dice",
     "Dig",
@@ -720,17 +699,9 @@ verbatim = [
     "Entrati",
     "Entwined Forever",
     "Epimetheus",
-    "Epoch Operation Vessel Emblem",
     "Erpo",
     "Error=",
     "Esc",
-    "Eschatos Necramech Helmet",
-    "Eskhatos Infinitas Ephemera",
-    "Eskhatos Necramech Skin",
-    "Eskhatos Parazon Skin",
-    "Eskhatos Pauldrons",
-    "Eskhatos Sekhara",
-    "Eskhatos Sugatra",
     "Ethniu",
     "Eurasia",
     "Everest",
@@ -815,7 +786,6 @@ verbatim = [
     "Fluffy",
     "Fluid Mechanics",
     "Fly",
-    "Follie Coulrophobia Glyph",
     "Font",
     "Fool",
     "For Narmer",
@@ -1100,7 +1070,6 @@ verbatim = [
     "JDT",
     "JPEG Turbo",
     "Jack",
-    "Jack O'Naut Keychain Sugatra",
     "Jamescell",
     "Jammer",
     "Jammin",
@@ -1204,7 +1173,6 @@ verbatim = [
     "Larissa",
     "Larzac",
     "Laser",
-    "Last Laugh Ki'Teer Glyph",
     "Laughin'",
     "Lax",
     "Layout 1",
@@ -1245,12 +1213,9 @@ verbatim = [
     "Linea",
     "Lineup",
     "Link",
-    "Linked Transporter",
-    "Linked Transporter Exit",
     "Lions",
     "Lipsync",
     "Liquid",
-    "Liset Calaverita Skin",
     "Lista",
     "Lith",
     "Little",
@@ -1385,7 +1350,6 @@ verbatim = [
     "Monolith",
     "Monster",
     "Montes",
-    "Moon Devourer Honoria",
     "Morax",
     "More",
     "Mot",
@@ -1443,21 +1407,14 @@ verbatim = [
     "Nails",
     "Nakki",
     "Narcissus",
-    "Narin Agile Animation Set",
-    "Narin Glyph - Bright",
-    "Narin Glyph - Dark",
-    "Narin Noble Animation Set",
     "Natural",
     "NavNow",
-    "Navic Prime Sentinel Accessories",
     "Neck",
     "Nemed",
     "Neo_182",
-    "Neolyst Natah Glyph",
     "Neon",
     "NeonGlow",
     "NeonLights",
-    "Neote Rapier Skin",
     "Nereid",
     "Nertz",
     "Neruda",
@@ -1471,16 +1428,6 @@ verbatim = [
     "Nimble",
     "Nimus",
     "Nine",
-    "Niveus Dark Dagger Skin",
-    "Niveus Dark Split-Sword Skin",
-    "Niveus Dark Sword Skin",
-    "Niveus Glaxion Skin",
-    "Niveus Liset Skin",
-    "Niveus Nepheri Skin",
-    "Niveus Orvius Skin",
-    "Niveus Paracesis Skin",
-    "Niveus Quellor Skin",
-    "Niveus Sumdali",
     "Nix",
     "No God Above Knowledge",
     "No2rningBack",
@@ -1534,45 +1481,6 @@ verbatim = [
     "OkButton_en.png",
     "Old",
     "Old Mans Regret",
-    "Old War Artillery Base",
-    "Old War Artillery Generator",
-    "Old War Artillery Gun",
-    "Old War Battle Flag",
-    "Old War Communication Relay",
-    "Old War Console",
-    "Old War Drone Battery",
-    "Old War Flood Light",
-    "Old War Grineer Antenna",
-    "Old War Grineer Battery",
-    "Old War Ladder",
-    "Old War Lantern (Handheld)",
-    "Old War Lockbox",
-    "Old War Platform",
-    "Old War Platform Base",
-    "Old War Relay Antenna",
-    "Old War Shield Battery",
-    "Old War Shield Generator",
-    "Old War Standard Pole",
-    "Old War Storage Box",
-    "Old War Storage Crate",
-    "Old War Storage Palette",
-    "Old War Stretcher (Folded)",
-    "Old War Stretcher (Unfolded)",
-    "Old War Stunray (Base)",
-    "Old War Stunray (Emitter)",
-    "Old War Supply Box",
-    "Old War Supply Locker",
-    "Old War Tank Trap",
-    "Old War Thumper Cowl",
-    "Old War Thumper Hammer",
-    "Old War Thumper Leg",
-    "Old War Thumper Piston",
-    "Old War Thumper Shield",
-    "Old War Thumper Stabilizer",
-    "Old War Thumper Turret",
-    "Old War Transport",
-    "Old War Trench Support",
-    "Old War Wall Sconce",
     "Olives",
     "Olla",
     "Olympus",
@@ -1719,9 +1627,7 @@ verbatim = [
     "Pray",
     "Preppy",
     "Press Start",
-    "Preview Wings",
     "Primate Sigil",
-    "Prime Grineer Communication Tower",
     "Prince",
     "Princess",
     "Private",
@@ -1749,7 +1655,6 @@ verbatim = [
     "Q1",
     "Q2",
     "Q3",
-    "Qorvex Basilica Glyph",
     "Queen",
     "Quick",
     "Quiet",
@@ -1779,7 +1684,6 @@ verbatim = [
     "Rag",
     "Rage",
     "Rags",
-    "Railmaker Honoria",
     "Rainbow",
     "Raining",
     "Rajko",
@@ -1805,14 +1709,12 @@ verbatim = [
     "Reldresal",
     "Remington",
     "Remix",
-    "Replay Cinematic",
     "Res",
     "Resident",
     "Resolution",
     "Restart Chapter",
     "Restart Checkpoint",
     "Resume",
-    "Retributor Honoria",
     "Retro",
     "Reverb",
     "Reward",
@@ -1918,7 +1820,6 @@ verbatim = [
     "Serial",
     "Server",
     "Setebos",
-    "Sevagoth Prime Pack",
     "Seven",
     "Shackle",
     "Shackler",
@@ -1960,14 +1861,10 @@ verbatim = [
     "Single",
     "Single Player",
     "Sinwars",
-    "Sirius vs. Orion Poster",
     "Six",
     "Ska",
     "Skate",
     "Skeezy",
-    "Skeleton (Prone)",
-    "Skeleton (Sitting)",
-    "Skeleton (Supine)",
     "Skid",
     "Skill",
     "Skillet",
@@ -2143,8 +2040,6 @@ verbatim = [
     "Tapes",
     "Tapper",
     "Taranis",
-    "Taubound Honoria",
-    "Taubound Sigil",
     "Taveuni",
     "Tax",
     "TayTay",
@@ -2187,12 +2082,9 @@ verbatim = [
     "The Creeping Dark",
     "The Devil Is Home",
     "The Evolution Engine",
-    "The Final Verdict Honoria",
     "The Fragmented",
     "The Great Despair",
-    "The Haunted Honoria",
     "The Master Returns",
-    "The Moon Killer Honoria",
     "The Offering",
     "The Old Blood",
     "The Profit",
@@ -2336,7 +2228,6 @@ verbatim = [
     "Vapor Trails",
     "Varro",
     "Vashtav",
-    "Vay Hek's Nightmare Honoria",
     "Vedic",
     "Veles",
     "Venera",
@@ -2360,7 +2251,6 @@ verbatim = [
     "Void",
     "Vor's Prize",
     "Vorbis",
-    "Voruna Prime Massacre Glyph",
     "Vulkan Memory Allocator",
     "W",
     "W1",
@@ -2490,7 +2380,6 @@ verbatim = [
     "Zerohunt",
     "Zeta",
     "Zeugma",
-    "Zioa Vessel Glyph",
     "Zip",
     "Zit",
     "Zlib",
@@ -2498,6 +2387,7 @@ verbatim = [
     "Zone",
     "[DEV] Add Light",
     "[DEV] Do Trick",
+    "[DEV_ONLY] Test Key",
     "[PH]",
     "[PH] - Thumper Bounty",
     "[PH] ACT BOOSTER",
@@ -2505,8 +2395,6 @@ verbatim = [
     "[PH] AH ALLY LEADER",
     "[PH] ATHENAEUM DESC",
     "[PH] AVAILABLE",
-    "[PH] Abductor",
-    "[PH] Abductor Desc",
     "[PH] Adult B",
     "[PH] Adult D",
     "[PH] Adult I",
@@ -2524,9 +2412,6 @@ verbatim = [
     "[PH] Alliance Gilded Sigil",
     "[PH] Ammo Link",
     "[PH] Ammo Link Desc",
-    "[PH] Archer",
-    "[PH] Archer Desc",
-    "[PH] Archer Lustratus Desc",
     "[PH] Archon Chest Plate",
     "[PH] Archon Leg Plates",
     "[PH] Archon Shoulder Plates",
@@ -2552,9 +2437,6 @@ verbatim = [
     "[PH] Blinding Pulse",
     "[PH] BlinkSlam",
     "[PH] BlinkSlam Desc",
-    "[PH] Bloomhead Energy",
-    "[PH] Boss Desc",
-    "[PH] Boss Name",
     "[PH] Bow Cautious Shot",
     "[PH] Branch C Defaults",
     "[PH] CLUE LIST",
@@ -2578,10 +2460,8 @@ verbatim = [
     "[PH] Christmas Maggot",
     "[PH] Christmas Moa",
     "[PH] Christmas Nutcracker",
-    "[PH] Clear Neighborhood",
     "[PH] Consecutive Pressure Point",
     "[PH] Convergence Evoker",
-    "[PH] Convoy Drone Desc",
     "[PH] Corpus Moa Articula",
     "[PH] Corpus Scrambus Articula",
     "[PH] Corpus Train Car",
@@ -2590,22 +2470,14 @@ verbatim = [
     "[PH] Crate",
     "[PH] Crewship Booster",
     "[PH] Crewship Trooper Desc",
-    "[PH] Criminogenic",
     "[PH] Cropped 4",
     "[PH] Cursors",
     "[PH] CustomLotus",
     "[PH] Cuthol Aquarium Fish",
     "[PH] DEFEND THE TRAIN",
     "[PH] Daily Special Aw",
-    "[PH] Dandy Addict",
-    "[PH] Dandy Addict Desc",
     "[PH] Dargyn",
     "[PH] Defend",
-    "[PH] Defend the Engineer",
-    "[PH] Defend the Vehicle",
-    "[PH] Defense Stage Completed",
-    "[PH] Deposit",
-    "[PH] Deposit Threshold",
     "[PH] Derf Anyo",
     "[PH] Desc",
     "[PH] Description",
@@ -2642,7 +2514,6 @@ verbatim = [
     "[PH] Engine E",
     "[PH] Engine F",
     "[PH] Engine G",
-    "[PH] Enter Brysko",
     "[PH] Entrati Artifact",
     "[PH] Entrati Artifact Description",
     "[PH] Erra Sentient Description",
@@ -2655,7 +2526,6 @@ verbatim = [
     "[PH] FIND FATHER DESC",
     "[PH] FIND FATHER NAME",
     "[PH] FX SET",
-    "[PH] Find the Vehicle",
     "[PH] Flak Cannon",
     "[PH] Fleeing Maw",
     "[PH] Fleeing Maw Desc",
@@ -2709,10 +2579,8 @@ verbatim = [
     "[PH] HeadChargingAttack",
     "[PH] HeadChargingAttack Desc",
     "[PH] Health Regeneration Potion",
-    "[PH] Heavy Archgun Unit",
     "[PH] Hellion RPG",
     "[PH] Hellion RPG Ult",
-    "[PH] High Rollers",
     "[PH] HoloEvasion",
     "[PH] HoloEvasion Desc",
     "[PH] HolographicIllusionRing",
@@ -2733,15 +2601,9 @@ verbatim = [
     "[PH] Infested Space Latcher",
     "[PH] InfestedLichMagnetize",
     "[PH] InfestedLichMagnetize Desc",
-    "[PH] Interdictor",
-    "[PH] Interdictor Desc",
     "[PH] Ivara Navigator Fx",
     "[PH] Ivara Prowl Fx",
     "[PH] Ivara Quiver Fx",
-    "[PH] Jeldrin Desc",
-    "[PH] Jetpack Leaper",
-    "[PH] Jetpack Leaper Desc",
-    "[PH] Joyride",
     "[PH] Jumpiter Basilisk",
     "[PH] Jupiter Harpi",
     "[PH] Jupiter Weaver",
@@ -2796,11 +2658,6 @@ verbatim = [
     "[PH] Marie Shielding Roll",
     "[PH] Match Flight",
     "[PH] Match Flight Desc",
-    "[PH] Medic",
-    "[PH] Medic Desc",
-    "[PH] Medicant Addict",
-    "[PH] Medicant Addict Desc",
-    "[PH] Meet the Agent",
     "[PH] Mesa Peacemaker Fx",
     "[PH] MindhackMusic",
     "[PH] MindhackMusic Desc",
@@ -2809,17 +2666,12 @@ verbatim = [
     "[PH] Modular AW Vendor",
     "[PH] Modular AWs",
     "[PH] Mountain",
-    "[PH] Mounted Dax",
-    "[PH] Mounted Dax Desc",
-    "[PH] Move On",
     "[PH] Munit Gear",
     "[PH] NL ALLY",
     "[PH] NL ALLY LEADER",
     "[PH] Name",
     "[PH] Name Your Aw",
     "[PH] Narmer Veil Hood",
-    "[PH] Ninja",
-    "[PH] Ninja Desc",
     "[PH] Nukor Inflation",
     "[PH] Nyx 1999 Helmet",
     "[PH] OUTRO SUBTITLES 003",
@@ -2836,30 +2688,21 @@ verbatim = [
     "[PH] Ottoman",
     "[PH] PS ALLY",
     "[PH] PS ALLY LEADER",
-    "[PH] Perita",
-    "[PH] Pig Pen",
     "[PH] Pilot",
     "[PH] Platformer",
     "[PH] Platformer Score",
     "[PH] Podium",
-    "[PH] Points Collected",
     "[PH] Predasite Parts",
     "[PH] Prime Decorations",
     "[PH] Prism Augment",
     "[PH] Projectile Damage",
-    "[PH] Protect the Bloomhead",
     "[PH] Protection",
     "[PH] Proximity Fuse",
     "[PH] Pulse Spear",
     "[PH] Quick Combo",
     "[PH] RV ALLY",
     "[PH] RV ALLY LEADER",
-    "[PH] Racket",
-    "[PH] Racket Macguffin",
-    "[PH] Racket Protection",
     "[PH] Rampart",
-    "[PH] Ranged Mounted Desc",
-    "[PH] Ranged Mounted Unit",
     "[PH] Reach the Docks",
     "[PH] Recovered Spectre Shotgun",
     "[PH] Recovered Tekna Pistol",
@@ -2874,7 +2717,6 @@ verbatim = [
     "[PH] Rime Rounds",
     "[PH] Ring",
     "[PH] Ripper Bullets",
-    "[PH] Rubber Duck",
     "[PH] Rune Emptiness",
     "[PH] Ryoku Ally Desc",
     "[PH] Ryoku's Tactical Supplies",
@@ -2887,7 +2729,6 @@ verbatim = [
     "[PH] SOLVE PUZZLE",
     "[PH] SWARM",
     "[PH] Screen (Privacy)",
-    "[PH] Secure ",
     "[PH] Seismic Data Coordinates",
     "[PH] Sentient Artifact",
     "[PH] Sentient Conregrowthstraight01",
@@ -2928,42 +2769,15 @@ verbatim = [
     "[PH] SummonTentacles Desc",
     "[PH] Support Ward Augment",
     "[PH] Survive",
-    "[PH] Swordsman",
-    "[PH] Swordsman Desc",
-    "[PH] Swordswoman",
-    "[PH] Swordswoman Desc",
     "[PH] TECHROT CLOUD",
     "[PH] THEIR REWARD",
     "[PH] THRAX FOOTMAN",
     "[PH] Table",
     "[PH] Table (Round)",
-    "[PH] Tau Aerolyst ",
-    "[PH] Tau Aerolyst Desc",
-    "[PH] Tau Alkonost",
-    "[PH] Tau Alkonost Desc",
-    "[PH] Tau Brachiolyst",
-    "[PH] Tau Brachiolyst Desc",
-    "[PH] Tau Clotholyst",
-    "[PH] Tau Clotholyst Desc",
-    "[PH] Tau Esoptrolyst ",
-    "[PH] Tau Esoptrolyst Name",
-    "[PH] Tau Fornax Quest",
-    "[PH] Tau Lobalyst",
-    "[PH] Tau Lobalyst Desc",
-    "[PH] Tau Raknolyst",
-    "[PH] Tau Russian Roulette",
-    "[PH] Tau Taknolyst Desc",
-    "[PH] Tau Vomvalyst",
-    "[PH] Tau Vomvalyst Desc",
-    "[PH] Tau Vulchie",
-    "[PH] Tau Vulchie Desc",
-    "[PH] Tau in Sight",
     "[PH] Technorot",
     "[PH] Technorot Desc",
     "[PH] Television Ephemera",
     "[PH] Teshin Nikana",
-    "[PH] The Twins Desc",
-    "[PH] Thief",
     "[PH] Thumper Bronze Trophy",
     "[PH] Thumper Crystal",
     "[PH] Thumper Crystal Trophy",
@@ -2974,13 +2788,10 @@ verbatim = [
     "[PH] Tridentia",
     "[PH] Trinity 1999 Helmet",
     "[PH] Ultimate Invisibility",
-    "[PH] Unified New",
-    "[PH] Upgrades",
     "[PH] Vampire Melee",
     "[PH] Vampire Pistol",
     "[PH] Vampire Rifle",
     "[PH] Vampire Shotgun",
-    "[PH] Vehicle Repaired",
     "[PH] Vena's Hoard",
     "[PH] Vessel",
     "[PH] Vessel Smash",
@@ -3000,13 +2811,13 @@ verbatim = [
     "[PH] WING E Description",
     "[PH] WING F Description",
     "[PH] WING G Description",
-    "[PH] Wake the Bloomhead",
     "[PH] Weapon Stat Launcher",
     "[PH] Weapon Stat Melee",
     "[PH] Weapon Stat Pistol",
     "[PH] Weapon Stat Rifle",
     "[PH] Weapon Stat Shotgun",
     "[PH] Weapon Stat Sniper",
+    "[PH] Whiskers",
     "[PH] Wing A",
     "[PH] Wing B",
     "[PH] Wing C",
@@ -3043,7 +2854,6 @@ verbatim = [
     "[PH] Zariman Statue Ship",
     "[PH] Zariman Wall Clock",
     "[PH] Zarman Classroom Chair",
-    "[PH] Zoff Desc",
     "[PH]Anarch Firbolg Descripton",
     "[PH]AnemoneFingerPrint",
     "[PH]Archon Dual Dagger Combo",
@@ -3073,13 +2883,11 @@ verbatim = [
     "[PH]Somantic Orb",
     "[PH]Thumper Hunt",
     "[PH]Venus Landscape",
-    "[PH} Archer Lustratus",
     "^_^",
     "__________",
     "°",
     "…",
     "∞",
-    "�  □",
 ]
 
 [name]
@@ -3087,6 +2895,7 @@ verbatim = [
 " (ON)" = "(ВКЛ)"
 " Oper--" = "Опера--"
 " Thank you Simaris-" = " Спасибо Симэрис-"
+" [PH] Secured" = "Зачищено"
 "!$@%#^$%&WU^RJYSFHGBDZVSC WHAT" = '!;"%№:;%?ЦГТ:КОНЫАРПИВЯМЫС ЧТО'
 '"Again"' = '"Ещё раз"'
 '"Are you the Emissary?" ' = "«Ты Эмиссар?» "
@@ -3284,7 +3093,7 @@ verbatim = [
 "+1000 Armor" = "+1000 к защите"
 "+1000 Health" = "+1000 к Здоровью"
 "+20 Initial Combo Count" = "+20 к стартовому счётчику комбо"
-"+200% Duration" = "+200% к продолжительности"
+"+200% Duration" = "+200% к длительности"
 "+200% Strength" = "+200% к силе"
 "+250% Melee Damage" = "+250% к урону в ближнем бою"
 "+30 Initial Combo Count" = "+30 к стартовому счётчику комбо"
@@ -3438,6 +3247,7 @@ verbatim = [
 "5:00 PM EST" = "1:00 МСК"
 "5th Attack" = "5-я атака"
 "6 Dependants" = "6 родственников"
+"6 Players Required" = "Требуется 6 игроков"
 "6000 x Kuva" = "6000 Кувы"
 "64-Bit Mode" = "64-битный режим"
 "6:00 AM EST" = "14:00 МСК"
@@ -3480,6 +3290,7 @@ verbatim = [
 A = "У"
 'A "fugitive."' = "«Беглец»."
 "A Button" = "Кнопка A"
+"A Byte-sized Adventure" = "What Fables Are Made Of"
 "A Celebration" = "Празднование"
 "A Celebration of Unity" = "Празднование Единства"
 "A Century of Death" = "Век смерти"
@@ -4725,6 +4536,7 @@ Arbiter = "Арбитр"
 "Arbiters of Hexis" = "Арбитры Гексиса"
 "Arbiters of Hexis Glyph" = "Глиф: Арбитры Гексиса"
 "Arbiters of Hexis Operative" = "Оперативник Арбитров Гексиса"
+"Arbiters of Hexis Sigil" = "Сигил Арбитров Гексиса"
 Arbitration = "Арбитраж"
 "Arbitration Drones" = "Арбитражные дроны"
 "Arbitration Shield Drone" = "Дрон-щитогенератор Арбитража"
@@ -5084,6 +4896,7 @@ Artist = "Художник"
 "Artist " = "Художник "
 "Artist for" = "артист"
 Arturos = "Артурос"
+"Arturos Vessel Glyph" = "Глиф: Сосуд Артурос"
 "Aru Ink" = "Татуаж: Ару"
 "Arum Spinosa" = "Арум Спиноза"
 "Arum Spinosa Guard" = "Арум Спиноза: Щит"
@@ -5477,7 +5290,7 @@ Avex = "Авекс"
 Aviator = "Авиатор"
 Avichaea = "Авичей"
 "Avichaea Call Point" = "Место призывы авичея"
-"Avichaea Echo-Lure" = "ЭХО-МАНОК ДЛЯ АВИЧЕЯ"
+"Avichaea Echo-Lure" = "Эхо-Манок для Авичей"
 Avionics = "Авионика"
 "Avyrdi Shoulder Armor" = "Наплечники: Авирди"
 "Awaiting Dry Dock Integration" = "Ожидание интеграции в сухой док"
@@ -5850,6 +5663,7 @@ Banshee = "Банши"
 "Banshee Soprana Skin" = "Скин Банши: Сопрана"
 "Banshee Specter" = "Спектр Банши"
 "Banshee Systems" = "Банши: Система"
+"Banshee Threnodia Glyph" = "Глиф Банши «Тренодия»"
 "Banshee Threnodia Helmet" = "Шлем Банши: Тренодия"
 "Banshee Threnodia Shoulder Armor" = "Наплечная броня Банши: Тренодия"
 "Banshee Threnodia Skin" = "Скин Банши: Тренодия"
@@ -6029,6 +5843,7 @@ Benevolent = "Доброжелательный"
 "Bennu Syandana" = "Сандана: Бенну"
 "Bennyfits Glyph" = "Глиф: Bennyfits"
 Berryn = "Беррин"
+"Berserk Crucible Honoria" = "Почесть: Берсерк Горнила"
 "Berserker Bundle" = "Набор: Берсерк"
 "Berserker Fury" = "Ярость Берсерка"
 "Beryl Antitoxin" = "Антитоксин: Берилл"
@@ -6248,7 +6063,7 @@ Bloodthirst = "Кровожадность"
 Bloodthirsty = "Кровожадность"
 "Bloody Fall" = "Кровавый Водопад"
 Bloom = "Свечение"
-"Bloom Addict" = "Одержимый Цветением"
+"Bloom Addict" = "Цветоман"
 "Bloom Guardian Amar" = "Хранитель цветов Амар"
 "Bloom Intensity" = "Интенсивность свечения"
 "Bloom Sigil" = "Сигил: Сияние"
@@ -6379,6 +6194,10 @@ Bombard = "Бомбардировщик"
 "Bombastine's Malice" = "Злоба Бомбастина"
 "Bombyx Syandana" = "Сандана: Бомбикс"
 "Bondi K-Drive" = "Бонди К-Драйв"
+"Bone Pile" = "Куча костей"
+"Bone Pile (Large)" = "Куча костей (большая)"
+"Bone Pile (Small)" = "Куча костей (маленькая)"
+"Bone Pile (Very Large)" = "Куча костей (очень большая)"
 Bonewidow = "Костяная Вдова"
 "Bonewidow Capsule" = "Костяная Вдова: Капсула"
 "Bonewidow Casing" = "Костяная Вдова: Каркас"
@@ -6901,7 +6720,7 @@ CICERO = "ЦИЦЕРОН"
 "CICERO CRISIS GOLD TROPHY" = "ЗОЛОТОЙ ТРОФЕЙ: КРИЗИС ЦИЦЕРОНА"
 "CICERO CRISIS SILVER TROPHY" = "СЕРЕБРЯНЫЙ ТРОФЕЙ: КРИЗИС ЦИЦЕРОНА"
 CIPHER = "ШИФР"
-"CITRINE PRIME" = "ЦИТРИНА ПРАЙМ"
+"CITRINE PRIME" = "КУЛЛЕРВО ПРАЙМ"
 CLAIM = "ЗАБРАТЬ"
 "CLAIM & USE" = "ЗАБРАТЬ И ИСПОЛЬЗОВАТЬ"
 "CLAIM ALL" = "ЗАБРАТЬ ВСЕ"
@@ -7149,7 +6968,7 @@ CURRENT = "ТЕКУЩИЕ"
 "CUSTOMIZE POSTER" = "НАСТРОЙКА ПОСТЕРА"
 "CUSTOMIZE TENNO" = "ИЗМЕНИТЬ ТЭННО"
 "CUSTOMIZE TEXT" = "ИЗМЕНИТЬ ТЕКСТ"
-"CUSTOMIZE VESSEL" = "???"
+"CUSTOMIZE VESSEL" = "КАСТОМИЗАЦИЯ СОСУДА"
 CYCLE = "ИЗМЕНИТЬ"
 "CYCLE SYMBOL KEY" = "ИЗМЕНИТЬ СИМВОЛ КЛЮЧ"
 CYLINDER = "ЦИЛИНДР"
@@ -7297,7 +7116,7 @@ Captain = "Капитан"
 "Captive Rescue" = "Спасение пленных"
 "Captive Rescued" = "Спасено пленников"
 "Captive Sprodling" = "Захваченный Грибулёк"
-"Captive Virmink" = "Захваченная Винорка"
+"Captive Virmink" = "Захваченная Вирнорка"
 "Captura Music Volume" = "Громкость музыки в Каптуре"
 "Capture Deimos Wildlife" = "Сбор фауны Деймоса"
 "Capture Maroo" = "Поймайте Мэру"
@@ -7948,6 +7767,7 @@ Clem = "Клем"
 Clerk = "Клерк"
 "Click To Cancel" = "Нажмите, чтобы отменить"
 "Climbing Vines" = "Ползучие лозы"
+"Clionadh Honoria" = "Почесть: Клиодна"
 "Clip Delegation" = "Переброска обоймы"
 "Cloak Arrow" = "Маскировочная стрела"
 "Cloak and Dagger" = "Плащ и кинжал"
@@ -8186,6 +8006,7 @@ Communities = "Общественных Связей"
 "Community Caliban Glyph" = "Глиф сообщества: Калибан"
 "Community Cavalero Graffiti Glyph" = "Глиф сообщества: Граффити - Кавальеро"
 "Community Chroma Glyph" = "Глиф сообщества: Хрома"
+"Community Citrine Glyph" = "Глиф сообщества: Цитрина"
 "Community Clem Comic Glyph" = "Глиф сообщества: Граффити - Клем"
 "Community Customizations" = "Кастомизации сообщества"
 "Community Dagath Glyph" = "Глиф сообщества: Дагас"
@@ -8194,6 +8015,7 @@ Communities = "Общественных Связей"
 "Community Event" = "Событие сообщества"
 "Community Figure" = "Фигура сообщества"
 "Community Follie Glyph" = "Глиф сообщества: Фолли"
+"Community Frost Glyph" = "Глиф сообщества: Фрост"
 "Community Garuda Glyph" = "Глиф сообщества: Гаруда"
 "Community Guidelines" = "Правила сообщества"
 "Community Gyre Glyph" = "Глиф сообщества: Джайра"
@@ -8205,7 +8027,9 @@ Communities = "Общественных Связей"
 "Community Limbo Glyph" = "Глиф сообщества: Лимбо"
 "Community Mag Glyph" = "Глиф сообщества: Мэг"
 "Community Mother Graffiti Glyph" = "Глиф сообщества: Граффити - Мать"
+"Community Narin Glyph" = "Глиф сообщества: Нарин"
 "Community Nokko Glyph" = "Глиф сообщества: Нокко"
+"Community Octavia Glyph" = "Глиф сообщества: Октавия"
 "Community Of Tenno" = "Сообщество Тэнно"
 "Community On-lyne Drillbit Glyph" = "Глиф сообщества: On-lyne - Дриллбит"
 "Community On-lyne Harddrive Glyph" = "Глиф сообщества: On-lyne - Харддрайв"
@@ -8214,6 +8038,7 @@ Communities = "Общественных Связей"
 "Community Qorvex Glyph" = "Глиф сообщества: Корвекс"
 "Community Revenant Glyph" = "Глиф сообщества: Ревенант"
 "Community Saryn Glyph" = "Глиф сообщества: Сарина"
+"Community Sevagoth Glyph" = "Глиф сообщества: Севагот"
 "Community Sigil" = "Сигил: Сообщество"
 "Community Styanax Glyph" = "Глиф сообщества: Стинакс"
 "Community Tennobaum Aoi Glyph" = "Глиф сообщества: Тэннобаум - Аои"
@@ -8278,6 +8103,7 @@ Complexion = "Тон кожи"
 "Complexion A-43" = "Тон кожи А-43"
 "Complexion A-92" = "Тон кожи А-92"
 "Complexion B-17" = "Тон кожи B-17"
+"Complexion B-17 [Legacy]" = "Тон кожи B-17 [Наследие]"
 "Complexion B-27" = "Тон кожи B-27"
 "Complexion C-24" = "Тон кожи C-24"
 "Complexion D-58" = "Тон кожи D-58"
@@ -8299,7 +8125,6 @@ Complexion = "Тон кожи"
 "Complexion S-33" = "Тон кожи S-33"
 "Complexion T-68" = "Тон кожи T-68"
 "Complexion Tint" = "Оттенок кожи"
-"Complexion V-18" = "Тон кожи B-17 [Наследие]"
 "Complexion V-19" = "Тон кожи V-19"
 Compliance = "Центра Соответствия"
 Components = "Компоненты"
@@ -8420,12 +8245,13 @@ Conflict = "Конфликт"
 "Connla Sprout Extract" = "Экстракт Конлы"
 "Connla Sprout Seed" = "Семя: Росток Конлы"
 Conquera = "Победа"
-"Conquera 2023 Community Display" = "Дисплей сообщества «Победа-2023»"
+"Conquera 2023 Community Display" = "Дисплей сообщества: Победа-2023"
 "Conquera 2024 Community Display" = "Дисплей сообщества: Победа-2024"
 "Conquera 2025 Community Display" = "Дисплей сообщества: Победа-2025"
 "Conquera 2026 Community Display" = "Дисплей сообщества: Победа-2026"
 "Conquera Background" = "Фон: Победа"
 "Conquera Cateura Frame Display" = "Дисплей: Победа - Катеура"
+"Conquera Cateura Signa" = "Сигна: Победа - Катеура"
 "Conquera Cherry Tree Ink" = "Татуаж «Победа — Сакура»"
 "Conquera Decoration" = "Украшение: Победа"
 "Conquera Emblem" = "Эмблема: Победа"
@@ -8440,8 +8266,10 @@ Conquera = "Победа"
 "Conquera Glyph VI" = "Глиф: Победа VI"
 "Conquera Glyph VII" = "Глиф: Победа VII"
 "Conquera Glyph VIII" = "Глиф: Победа VIII"
+"Conquera Glyph X" = "Глиф: Победа X"
+"Conquera Honoria" = "Почесть: Победа"
 "Conquera II Ephemera" = "Эфемера: Победа II"
-"Conquera III Ephemera" = "Эфемера «Победа III»"
+"Conquera III Ephemera" = "Эфемера: Победа III"
 "Conquera Kuaka Floof" = "Пушистик: Куака - Победа"
 "Conquera Leg Ribbon" = "Наголенники: Лента победы"
 "Conquera Magnolia Ink" = "Татуаж «Победа — Магнолия»"
@@ -8917,8 +8745,7 @@ Credits = "Кредиты"
 "Crestbear Glyph" = "Глиф: Crestbear"
 "Crested Chest" = "Гербовый сундук"
 "Crested Chest Key" = "Ключ от гербового сундука"
-"Crested Frozen Chest" = "Гербовый сундук"
-"Crested Frozen Chests Opened: " = "Открыто гербовых сундуков: "
+"Crested Chests Opened: " = "Открыто гербовых сундуков: "
 "Cresting Peak" = "Вздымающийся Гребень"
 "Cresting Surf" = "Надвигающийся Прибой"
 Crew = "Экипаж"
@@ -9052,7 +8879,7 @@ Cryotra = "Криотра"
 "Cryptic Nostrum" = "Секретное лекарство"
 Cryptilex = "Криптилекс"
 "Cryptilex Call Point" = "Место призыва криптилекса"
-"Cryptilex Echo-Lure" = "ЭХО-МАНОК ДЛЯ КРИПТИЛЕКСА"
+"Cryptilex Echo-Lure" = "Эхо-Манок для Криптилекс"
 Cryptographer = "Криптограф"
 "Cryptographic Alu" = "Криптографическое Алу"
 Cryptosuctus = "Криптозакт"
@@ -9119,6 +8946,7 @@ Customer-Facing = "удовлетворения клиентов"
 "Customize Tagfer" = "Изменить Тагфера"
 "Customize UI Layout" = "Настройка пользовательского интерфейса"
 "Customize UI Theme" = "Настройки пользовательского интерфейса"
+"Customize Vessel" = "Кастомизация Сосуда"
 "Customize XInput Controller" = "Настроить контроллер XInput"
 "Custos Arch" = "Арка Кустос"
 "Cut Fish" = "Разделать рыбу"
@@ -10326,6 +10154,7 @@ Dex = "Декс"
 "Dex Sybaris" = "Декс Сибарис"
 Dexterity = "Ловкость"
 "Dezya Plant" = "Растение: Дезиа"
+"Dhampyre Syandana" = "Сандана: Дампир"
 "Diablillo Syandana" = "Сандана: Диаблилло"
 "Diagnosing Problem" = "Диагностируем проблему"
 Diagnostics = "Диагностика"
@@ -11257,7 +11086,7 @@ EQUIPMENT = "ЭКИПИРОВКА"
 "EQUIPMENT STATS" = "СТАТИСТИКА ПО СНАРЯЖЕНИЮ"
 EQUIPPED = "ИСПОЛЬЗУЕТСЯ"
 "ERIS JUNCTION" = "УЗЕЛ ЭРИДЫ"
-"ERIS NAV SEGMENT" = "НАВИГАЦИОННЫЙ МОДУЛЬ ЭРИДЫ"
+"ERIS NAV SEGMENT" = "НАВИГАЦИОННЫЙ МОДУЛЬ ЭРИДЫ МОРТЕМ"
 ESCAPE = "СБЕЖАТЬ"
 "ESCAPE GALLEON ORGO" = "СОВЕРШИТЕ ПОБЕГ С ГАЛЕОНА ОРГО"
 "ESCAPE ON THE K-DRIVE" = "СБЕГИТЕ НА К-ДРАЙВЕ"
@@ -11494,7 +11323,6 @@ Effishiency = "Эффективность рыбалки"
 "Eight Claw Sigil" = "Сигил: Восемь Когтей"
 "Eight Claw Silver Trophy" = "Серебряный трофей: Восемь Когтей"
 "Eight Claw Terracotta Trophy" = "Терракотовый трофей: Восемь Когтей"
-Eights = "Восьмёрки"
 "Einheri Balefire Charger Skin" = "Скин зарядника Погребального огня: Эйнери"
 "Eject Magazine" = "Съёмный Магазин"
 Ekhein = "Экхайн"
@@ -12150,6 +11978,7 @@ Epitaph = "Эпитаф"
 "Epitaph Prime Receiver" = "Эпитаф Прайм: Приёмник"
 "Epitaph Raya Skin" = "Скин Эпитафа: Райя"
 "Epitaph Receiver" = "Эпитаф: Приёмник"
+"Epoch Operation Vessel Emblem" = "Значок: Сосуд эпохальной операции"
 "Epoch Operation: Taubound" = "Операция «Эпоха: Связь с Тау»"
 "Epsilon Instruments" = "Инструменты: Эпсилон"
 "Equal Laceration" = "Равносильное Мучение"
@@ -12218,11 +12047,10 @@ Erato = "Эрато"
 "Erato Signa" = "Сигна: Эрато"
 "Ergo Glast" = "Эрго Гласт"
 "Ergo's Boardroom Scene" = "Сцена: Зал Эрго"
-Eris = "Эрида"
-"Eris Black" = "Эрида-чёрный"
+"Eris Black" = "Чёрный - Эрида Мортем"
 "Eris Dermacrust" = "Покров Эриды"
 "Eris Mortem" = "Гибель Эриды"
-"Eris Surface" = "Поверхность Эриды"
+"Eris Surface" = "Поверхность Эриды Мортем"
 "Erlang Prime Oculus" = "Окуляры: Эрланг Прайм"
 "Eroded Defenses" = "Коррозия Защиты"
 "Eroding Blight" = "Энтропийная Гниль"
@@ -12243,20 +12071,27 @@ Escape = "Побег"
 "Escape Velocity" = "Бегство"
 "Escape the Archon" = "Убегите от Архонта"
 "Escape the Factory" = "Совершите побег с фабрики"
+"Eschatos Necramech Helmet" = "Скин Некрамеха: Эсхатос"
 "Escort Conculyst Scout" = "Сопроводите конкулиста-разведчика"
 "Escort Fugitive to Safety " = "Сопроводите беглеца в безопасное место "
 "Escort the Payload" = "Обеспечьте безопасность Пакета данных"
 "Escuchon Regalia Collection" = "Коллекция: Регалия Эскушон"
 "Esher Devar" = "Девар-эшер"
 "Eskhatos Grimoire Skin" = "Скин Гримуара: Эсхатос"
+"Eskhatos Infinitas Ephemera" = "Эфемера: Инфинитас Эсхатос"
 "Eskhatos Ki'Teer Chest Guard" = "Нагрудник: Ки'Тиир Эсхатос"
 "Eskhatos Ki'Teer Ephemera" = "Эфемера: Ки'Тиир Эсхатос"
 "Eskhatos Ki'Teer Floof" = "Пушистик: Ки'Тиир Эсхатос"
-"Eskhatos Ki'Teer Glyph" = "Глиф: Ки'Тиир Эскатос"
+"Eskhatos Ki'Teer Glyph" = "Глиф: Ки'Тиир Эсхатос"
 "Eskhatos Ki'Teer Knee Guards" = "Наголенники: Ки'Тиир Эсхатос"
 "Eskhatos Ki'Teer Shoulder Guards" = "Наплечники: Ки'Тиир Эсхатос"
 "Eskhatos Mausolon Skin" = "Скин Мосолона: Эсхатос"
-"Eskhatos Necraloid Sigil" = "• Сигил: Некралоид Эсхатос"
+"Eskhatos Necraloid Sigil" = "Сигил: Некралоид Эсхатос"
+"Eskhatos Necramech Skin" = "Скин Некрамеха: Эсхатос"
+"Eskhatos Parazon Skin" = "Скин Паразона: Эсхатос"
+"Eskhatos Pauldrons" = "Наплечники: Эсхатос"
+"Eskhatos Sekhara" = "Секара: Эсхатос"
+"Eskhatos Sugatra" = "Сугатра: Эсхатос"
 Esophage = "Пищевод"
 "Esp4him Glyph" = "Глиф: Esp4him"
 "Espresso Shots" = "Эспрессо Выстрелы"
@@ -12707,7 +12542,6 @@ Extraction = "Эвакуация"
 "Extraction Expeditions" = "Экспедиции по добыче"
 Extractor = "Экскаватор"
 "Extractor Array" = "Построение Экстрактора"
-"Extractor Ready for Retrieval" = "Войдите в игру, чтобы получить доступ к своему Экстрактору ресурсов."
 Extrapolator = "Экстраполятор"
 "Extreme Cold" = "Экстремальный холод"
 "Extreme Velocity" = "Экстремальная Скорость"
@@ -12749,6 +12583,8 @@ FAILURE = "ПРОВАЛЕНО"
 "FAMILIAL DEBT-BOND" = "ДОЛГОВАЯ ОБЛИГАЦИЯ: НАСЛЕДСТВЕННАЯ"
 FAMILY = "СЕМЬЯ"
 "FAMILY TOKENS" = "ЗНАКИ СЕМЬИ"
+FAREWELL = "ПРОЩАЙ"
+"FAREWELL…" = "ПРОЩАЙ…"
 "FASS (CHAOS)" = "ФЭЗ (ХАОС)"
 "FASS FLOOF" = "ПУШИСТИК: ФЭЗ"
 "FAST TRAVEL" = "БЫСТРОЕ ПЕРЕМЕЩЕНИЕ"
@@ -13297,7 +13133,6 @@ Fitter = "Монтёр"
 Five = "Пять"
 "Five Fates Scene" = "Сцена: Пять судеб"
 "Five of a Kind" = "Пять одинаковых"
-Fives = "Пятёрки"
 "Fixated Drift" = "Фиксированный Дрифт"
 "Fizzbang Flourish" = "Искрящиеся Фанфары"
 "Flad Box Glyph" = "Глиф: Flad Box"
@@ -13448,6 +13283,7 @@ Foliage = "Листва"
 Follie = "Фолли"
 "Follie Agile Animation Set" = "Набор анимаций Фолли: Проворный"
 "Follie Chassis" = "Фолли: Каркас"
+"Follie Coulrophobia Glyph" = "Глиф: Фолли — Цветобоязнь"
 "Follie Glyph - Bright" = "Глиф: Фолли — светлый"
 "Follie Glyph - Dark" = "Глиф: Фолли — тёмный"
 "Follie Helmet" = "Шлем Фолли"
@@ -13576,10 +13412,8 @@ Fossilized = "Закостенелый"
 "Founders Program" = "Программа Основателей"
 "Founding Father Glyph" = "Глиф: Отец-основатель"
 "Founding Warlord" = "Основатель"
-"Foundry Build Completed" = "Один или несколько предметов в Кузнице готовы. "
 "Four Riders" = "Четыре всадника"
 "Four of a Kind" = "Четыре одинаковых"
-Fours = "Четвёрки"
 "Fourth Letter" = "Четвёртое письмо"
 "Fox Fusion Pack" = "Набор слияния: Лис"
 "Foxglove Syandana" = "Сандана: Наперстянка"
@@ -13830,7 +13664,6 @@ Full = "Полное"
 "Full Bore" = "В полную силу"
 "Full Capacity" = "Полная Вместимость"
 "Full Contact" = "Полный контакт"
-"Full House" = "Фулл-хаус"
 "Full Moon" = "Полная Луна"
 "Full Optimization" = "Полная Оптимизация"
 Fullscreen = "Полный экран"
@@ -14429,6 +14262,7 @@ Glissade = "Глиссад"
 "GlitchyGirl Glyph" = "Глиф: GlitchyGirl"
 "Globakk Syandana" = "Сандана: Глобакк"
 "Global Chat" = "Глобальный чат"
+"Global Harvesting Progress" = "Глобальный прогресс сбора"
 "Global Notifications in Chat" = "Глобальные уведомления в чате"
 "Global Settings" = "Глобальные Настройки"
 Globelight = "Светосфера"
@@ -15531,6 +15365,8 @@ Heat = "Огонь"
 "Heaven Stones Ephemera" = "Эфемера: Небесные камни"
 "Heavenly Cloak" = "Небесная вуаль"
 "Heavy Attack" = "Тяжелая Атака"
+"Heavy Attack Damage" = "Урон тяжелой атаки"
+"Heavy Attack Windup Speed" = "Скорость взмахов тяжелых атак"
 "Heavy Blade" = "Тяжёлый клинок"
 "Heavy Blade Arashi Skin" = "Скин Тяжёлого Клинкового Оружия: Араши"
 "Heavy Blade Dogma Skin" = "Скин тяжёлого клинкового оружия: Догма"
@@ -15571,7 +15407,7 @@ Heat = "Огонь"
 Heciphron = "Гецифрон"
 "Heeding Call" = "Вняв Вызову"
 "Heightened Reflexes" = "Ускоренные Рефлексы"
-"Heimt Prime Sentinel Accessories" = "Аксессуары Стража «Хеймт Прайм»"
+"Heimt Prime Sentinel Accessories" = "Аксессуары cтража: Хеймт Прайм"
 "Heimt Prime Sentinel Mask" = "Маска стража: Хеймт Прайм"
 "Heimt Prime Sentinel Tail" = "Хвост стража: Хеймт Прайм"
 "Heimt Prime Sentinel Wings" = "Крылья стража: Хеймт Прайм"
@@ -15705,7 +15541,6 @@ Higasa = "Хигаса"
 "Higasa Receiver" = "Хигаса: Приёмник"
 "Higasa Serration" = "Зазубрины Хигасы"
 "Higasa Stock" = "Хигаса: Приклад"
-"High Card" = "Старшая карта"
 "High Contrast" = "Высокий Контраст"
 "High Contrast Theme" = "Тема: Контраст"
 "High Damage" = "Наносит высокий урон"
@@ -15717,7 +15552,6 @@ Higasa = "Хигаса"
 "High Performance" = "Режим высокой производит."
 "High Roller Credit Bundle" = "Комплект крупного игрока"
 "High Shader Quality" = "Оттенок высокого качества"
-"High Straight" = "Старший стрит"
 "High Value Vendor" = "Поставщик качественных товаров"
 "High Voltage" = "Высокое напряжение"
 Highbrow = "Интеллектуал"
@@ -16080,9 +15914,7 @@ I = "Я"
 "I'M PERFECTLY FINE" = "СО МНОЙ ВСЁ В ПОРЯДКЕ"
 "I'm the Captain Now" = "Теперь я капитан"
 "I... " = "Я…"
-"I... RETURN" = "Я... ВОЗВРАЩАЮСЬ"
 "IBEXAN ANTIGEN" = "АНТИГЕН: ИБЕКСАН"
-"ICEBLADE OF NARIN" = "ЛЕДЯНОЙ КЛИНОК НАРИН"
 ICON = "ИКОНКА"
 IKNOW = "ЯЗНАЮ"
 IMMUNITIES = "ИММУНИТЕТ"
@@ -16245,7 +16077,6 @@ ITEMS = "ПРЕДМЕТЫ"
 "Ice Wall (Large)" = "Стена из льда: Большая"
 "Ice Wave" = "Ледяная Волна"
 "Ice Wave Impedance" = "Ледяная Волна Сопротивления"
-"Iceblade of Narin" = "Ледяной клинок Нарин"
 "Icebound Neote Decoration" = "Украшение «Скованный льдом Неот»"
 "Iced Vallis" = "Ледяная Долина"
 "Icefields of Riddah" = "Ледяные поля Ридды"
@@ -16440,12 +16271,10 @@ Incomplete = "Не завершено"
 "Increased Secondary Weapon Damage" = "Увеличенный урон вторичного оружия."
 "Increased Shields and Recharge" = "Увеличенные щиты и перезарядка щитов"
 "Increased Status Chance Vulnerability" = "Повышенная уязвимость к шансу статуса"
-"Increased Weapon Critical Chance" = "Повышенный шанс критического урона оружием."
 "Increased Weapon Damage" = "Увеличен урон от оружия."
 "Increases Ground Slam Damage" = "Увеличивает урон от атаки по земле"
 "Increasing Burn Speed" = "Увеличение скорости записи"
 Incubated = "Инкубирован(а)"
-"Incubation is Complete" = "Инкубация завершена. Доступен новый компаньон. "
 "Incubator Power Core" = "Энергоядро инкубатора"
 "Incubator Segment" = "Сегмент Инкубатора"
 "Incubus Ribbon Syandana" = "Сандана: Лента Инкуба"
@@ -16479,6 +16308,7 @@ Infernum = "Инферно"
 "Infernum Begins in: " = "Инферно открывается через:"
 "Infernum Conquered" = "Инферно повержен"
 "Infernum Throne" = "Престол Инфернум"
+Infestation = "Заражение"
 "Infestation Battles Completed" = "Зачищено очагов Заражения"
 "Infestation Boss Kills" = "Убито боссов Заражённых"
 "Infestation Eradicated" = "Заражение зачищено"
@@ -16624,6 +16454,7 @@ Infiltrate = "Проникновение"
 "Infiltrate the Narmer Vault" = "Проникните в хранилище Нармера"
 Infiltrator = "Инфильтратор"
 Infinite = "Бесконечно"
+"Infinite Ammo" = "Бесконечные боеприпасы"
 "Inflatable Shoulder Armor" = "Наплечники: Надувные"
 "Info Tech" = "Инфотехник"
 "InfoDiversao Glyph" = "Глиф: InfoDiversao"
@@ -16975,6 +16806,7 @@ JUMPS = "ПРЫЖКИ"
 "JUST JOKING" = "ПРОСТО ШУЧУ"
 JUSTICE = "ПРАВОСУДИЕ"
 "Jack O'Naut" = "Джек O'Наут"
+"Jack O'Naut Keychain Sugatra" = "Сугатра: Джек O’Наут — брелок"
 "Jack O'Naut Recall Glyph" = "Глиф: Возвращение Джека О'Наута"
 "Jack O'Naut Statue" = "Статуя: Джек O'Наут"
 "Jack-O-Lotus Glyph" = "Глиф: Лотос Наберус"
@@ -17302,12 +17134,12 @@ Kahl = "Кахл"
 "Kahl's Fortitude Sigil" = "Сигил: Стойкость Кахла"
 "Kahl's Garrison" = "Гарнизон Кахла"
 Kahl-175 = "Кахл-175"
-"Kahl-175 Community Display" = "Дисплей сообщества «Кахл-175»"
+"Kahl-175 Community Display" = "Дисплей сообщества: Кахл-175"
 "Kahl-175 Community Glyph" = "Глиф сообщества: «Кахл-175»"
 "Kahl-175 Tennobaum Glyph" = "Глиф: Тэннобаум «Кахл-175»"
 "Kahtuss Prime Syandana" = "Сандана: Кахтусс Прайм"
 Kaithe = "Кайт"
-"Kaithe Community Display" = "Дисплей сообщества «Кайт»"
+"Kaithe Community Display" = "Дисплей сообщества: Кайт"
 "Kaithe Race" = "Скачки на кайтах"
 "Kaithe Race Begins in: " = "Гонка на Кайтах начнётся через: "
 "Kaithe Summon" = "Призыв кайта"
@@ -18179,7 +18011,7 @@ Larkspur = "Ларкспур"
 "Larunda Relay Reconstruction Site" = "Место восстановления реле Larunda"
 Larva = "Личинка"
 "Larva Burst" = "Разрыв Личинки"
-Larynde = "Ларинд"
+Larynde = "Ларинда"
 "Lasar Earrings" = "Серьги: Ласар"
 "Laser Deflection" = "Отклонение лазера"
 "Laser Limbo" = "Лазерное шоу"
@@ -18199,6 +18031,7 @@ Lasso = "Лассо"
 "Last Equipped" = "Последнее экипированное"
 "Last Gasp" = "Последний Вздох"
 "Last Herald" = "Последний Герольд"
+"Last Laugh Ki'Teer Glyph" = "Глиф: Последний смех Ки'Тиира"
 "Last Lesson" = "Последний Урок"
 "Last Minute Deal" = "Предложение в последний момент"
 "Last Selection" = "Последний выбор"
@@ -18621,11 +18454,14 @@ Link = "Связь"
 Linkage = "Комнаты Связи"
 "Linked Accounts" = "Привязанные аккаунты"
 "Linked Fate" = "Общая Судьба"
+"Linked Transporter" = "Связанный транспортёр"
+"Linked Transporter Exit" = "Выход связанного транспортёра"
 "Lion's Roar" = "Рёв Льва"
 Liquidation = "Ликвидация"
 "Liquidation Complete" = "Ликвидация завершена"
 Liset = "Лисет"
 "Liset Athari Skin" = "Скин Лисета: Аcари"
+"Liset Calaverita Skin" = "Скин Лисета: Калаверита"
 "Liset Cydonia Skin" = "Скин Лисета: Кидония"
 "Liset Dex Skin" = "Скин Лисета: Декс"
 "Liset Domestik Drone" = "Дрон-уборщик: Лисет"
@@ -18704,7 +18540,6 @@ Lock = "Заблокировать"
 "Lock Doors" = "Блокировать двери"
 "Lock Map Rotation" = "Отключить вращение миникарты"
 "Lock Room Editing" = "Заблокировать изменения помещения"
-"Lock Trait" = "Заблокировать характеристику"
 "Lock and Load" = "Заряжен и Готов"
 "Lock on to Dax" = "Выберите дакса в качестве цели"
 Lockbox = "Контейнер"
@@ -18902,7 +18737,6 @@ Lovetap = "Лавтап"
 "Low Gravity Mode" = 'Режим "Низкая гравитация"'
 "Low Guardian Chest Plate" = "Нагрудник: Младший Хранитель"
 "Low IQ" = "Низкий интеллект"
-"Low Straight" = "Младший стрит"
 "Low Yield" = "Низкая отдача"
 "Lower Vehrvod" = "Нижний Верхвод"
 "Loyal Blades" = "Верные клинки"
@@ -19037,7 +18871,7 @@ Lynx = "Рысь"
 "Lynxaria Glyph" = "Глиф: Lynxaria Glyph"
 Lyon = "Лион"
 "Lyon Allard" = "Лион Аллард"
-"Lyon Allard Community Display" = "Дисплей сообщества «Лион Аллард»"
+"Lyon Allard Community Display" = "Дисплей сообщества: Лион Аллард"
 "Lyon Floof" = "Пушистик: Лион"
 "Lyon Gemini Emote" = "Жест Лиона: Близнецы"
 "Lyon Gemini Skin" = "Скин Лиона: Близнецы"
@@ -19582,7 +19416,7 @@ Marie = "Мари"
 "Marie Gemini Emote" = "Жест Мари: Близнецы"
 "Marie Gemini Skin" = "Скин Мари: Близнецы"
 "Marie Leroux" = "Мари Леру"
-"Marie Leroux Community Display" = "Дисплей сообщества «Мари Леру»"
+"Marie Leroux Community Display" = "Дисплей сообщества: Мари Леру"
 "Marie's Amphitheater Date" = "Сцена: Свидание с Мари в Амфитеатре"
 "Marie's Cetus Date" = "Сцена: Свидание с Мари в Цетусе"
 "Marie's Cowl" = "Клобук Мари"
@@ -19790,6 +19624,7 @@ Meditate = "Медитация"
 "Meet Daughter" = "Познакомьтесь с Дочерью"
 "Meet Grandmother" = "Познакомьтесь с Бабушкой"
 "Meeting Adjourned" = "Отложенная встреча"
+"Mel Cantor" = "Мел Кантор"
 "Melee Afflictions" = "Мистика ближнего боя"
 "Melee Animosity" = "Враждебность ближнего боя"
 "Melee Arcane" = "Мистификатор ближнего боя"
@@ -20300,6 +20135,7 @@ Monotonal = "монотонности"
 "Moon Cephalon" = "Цефалон Луны"
 "Moon Clan" = "Лунный Клан"
 "Moon Crest Glyph" = "Глиф: Герб Луны"
+"Moon Devourer Honoria" = "Почесть: Лунный Пожиратель"
 "Moon Flag" = "Флаг Луны"
 "Moon Leader Emblem" = "Значок: Лидер лун"
 "Moon Oro Ornament" = "Орнамент: Оро Луны"
@@ -20311,7 +20147,6 @@ Monotonal = "монотонности"
 "Moondance Kubrow Armor" = "Броня кубрау: лунный танец"
 Moonflesh = "Лунная плоть"
 "Moonflesh Collected" = "Собранная лунная плоть"
-"Moonflesh Harvesting Progress" = "Глобальный прогресс сбора"
 "Moonflesh Locus Detected" = "Обнаружена лунная плоть"
 "Moonless Kavat Gene-Masking Kit" = "Генно-маскирующий набор каватов: Безлунный"
 "Moonless Kavat Pattern" = "Шаблон меха кавата: Безлунный"
@@ -20596,6 +20431,7 @@ NEW = "НОВИНКА"
 "NEW CONTROLLER" = "НОВЫЙ КОНТРОЛЛЕР"
 "NEW EVENT" = "НОВОЕ СОБЫТИЕ"
 "NEW GAMEMODE VARIANTS" = "НОВЫЕ ИГРОВЫЕ РЕЖИМЫ"
+"NEW GAMEMODE: THE ICEBIND" = "НОВЫЙ ИГРОВОЙ РЕЖИМ: ЛЕДЯНАЯ СВЯЗКА"
 "NEW GEAR" = "НОВОЕ СНАРЯЖЕНИЕ"
 "NEW HORDE DETECTED" = "ОБНАРУЖЕНА НОВАЯ ОРДА"
 "NEW HUB SCHEMA" = "СХЕМА НОВОГО ХАБА"
@@ -20753,15 +20589,19 @@ Naramon = "Нарамон"
 "Naramon Vanguard Honoria" = "Почесть: Авангард Нарамона"
 "Naramon Vosphene" = "Восфен: Нарамон"
 Narin = "Нарин"
+"Narin Agile Animation Set" = "Набор анимаций Нарин: Проворный"
 "Narin Baridegi Helmet" = "Шлем Нарин Баридеги"
 "Narin Bundle" = "Комплект: Нарин"
 "Narin Chassis" = "Нарин: Каркас"
+"Narin Glyph - Bright" = "Глиф: Нарин — светлый"
+"Narin Glyph - Dark" = "Глиф: Нарин — тёмный"
 "Narin Helmet" = "Шлем Нарин"
 "Narin Neuroptics" = "Нарин: Нейрооптика"
+"Narin Noble Animation Set" = "Набор анимаций Нарин: Статный"
 "Narin Prex" = "Прекс: Нарин"
 "Narin Skin" = "Скин Нарин"
 "Narin Systems" = "Нарин: Система"
-"Narin Warframe" = "Коллекция Банши: Тренодия"
+"Narin Warframe" = "Коллекция Комеи «Эншоуджо»"
 Narmer = "Нармер"
 "Narmer All Seeing Eye" = "Всевидящее око Нармера"
 "Narmer Arid Bombard" = "Пустынный Бомбардировщик Нармера"
@@ -20938,6 +20778,7 @@ Nautilus = "Наутилус"
 "Nave Prime Syandana" = "Сандана: Неф Прайм"
 "Nave Syandana" = "Сандана: Неф"
 "Navic Prime Mask" = "Маска: Навик Прайм"
+"Navic Prime Sentinel Accessories" = "Аксессуары cтража: Навик Прайм"
 "Navic Prime Tail" = "Хвост: Навик Прайм"
 "Navic Prime Wings" = "Крылья: Навик Прайм"
 "Naviga Prime Sugatra" = "Сугатра: Навига Прайм"
@@ -21102,10 +20943,12 @@ Neo = "Нео"
 "NeoNess007 Glyph" = "Глиф: NeoNess007"
 Neolyst = "Неолист"
 "Neolyst Natah Floof" = "Пушистик «Ната Неолист»"
+"Neolyst Natah Glyph" = "Глиф «Ната Неолист»"
 Neon = "Неон"
 "Neon Nights Livery" = "Ливрея: Неоновые ночи"
 "Neon Pride Wings" = "Неоновые Крылья Прайда"
 Neote = "Неоте"
+"Neote Rapier Skin" = "Скин Рапиры «Неоте»"
 "Neote's Dance" = "Танец Неоте"
 Nepheri = "Нефери"
 "Nephil Vasca Kavat" = "Васка кават: Нефил"
@@ -21187,7 +21030,7 @@ Newcomers = "Новички"
 "Newspaper Vending Machine" = "Автомат по продаже газет"
 "Newspaper Vending Machine (Small)" = "Автомат по продаже газет (маленький)"
 Nexifera = "Нексифера"
-"Nexifera Echo-Lure" = "ЭХО-МАНОК ДЛЯ НЕКСИФЕРЫ"
+"Nexifera Echo-Lure" = "Эхо-Манок для Нексифера"
 "Next Camera Target" = "Следующая позиция камеры"
 "Next Infernum Opening Soon" = "Скоро следующее открытие Инферно"
 "Next Mission" = "Следующая миссия"
@@ -21367,7 +21210,6 @@ Nikanas = "Никаны"
 "Nimandi Prime Shoulder Plates" = "Наплечники: Ниманди Прайм"
 "Nimble Gunner" = "Ловкий стрелок"
 "Nimble Scythe" = "Проворная коса"
-Nines = "Девятки"
 Ninkondi = "Нинконди"
 "Ninkondi Prime" = "Нинконди Прайм"
 "Ninkondi Prime Chain" = "Нинконди Прайм: Цепь"
@@ -21388,6 +21230,16 @@ Nistlepod = "Нистлпод"
 "Nitain Extract" = "Экстракт Нитаина"
 "Nitokh Statue" = "Статуя Ниток"
 "Nitro Boost" = "Нитроускорение"
+"Niveus Dark Dagger Skin" = "Скин Тёмного кинжала «Нивеус»"
+"Niveus Dark Split-Sword Skin" = "Скин двухклинкового Тёмного меча «Нивеус»"
+"Niveus Dark Sword Skin" = "Скин Тёмного меча «Нивеус»"
+"Niveus Glaxion Skin" = "Скин Глаксиона «Нивеус»"
+"Niveus Liset Skin" = "Скин Лисета «Нивеус»"
+"Niveus Nepheri Skin" = "Скин Нефери «Нивеус»"
+"Niveus Orvius Skin" = "Скин Орвиса «Нивеус»"
+"Niveus Paracesis Skin" = "Скин Парацесиса «Нивеус»"
+"Niveus Quellor Skin" = "Скин Кэллор «Нивеус»"
+"Niveus Sumdali" = "Сумдали «Нивеус»"
 No = "Нет"
 "No Active Pledge" = "Нет активной присяги"
 "No Antiserum For Injection" = "Нет Антисерума для инъекции"
@@ -21712,10 +21564,10 @@ Nunchaku = "Нунчаки"
 "Nunchaku Shoulder Holster" = "Плечевой Крепеж Нунчак"
 "Nunchaku Standard Holster" = "Стандартный Крепеж Нунчак"
 Nunchasa = "Нунчаса"
-"Nunchasa Grip" = "Рукоять Нунчаса"
-"Nunchasa Lower Limb" = "Нунчаса нижнее плечо"
-"Nunchasa String" = "Тетива Нунчаса"
-"Nunchasa Upper Limb" = "Нунчаса верхнее плечо"
+"Nunchasa Grip" = "Нунчаса: Рукоять"
+"Nunchasa Lower Limb" = "Нунчаса: Нижнее плечо"
+"Nunchasa String" = "Нунчаса: Тетива"
+"Nunchasa Upper Limb" = "Нунчаса: Верхнее плечо"
 Nurinarim = "Нуринарим"
 "Nusku Dual Pistol Skin" = "Скин Парных Пистолетов: Нуску"
 "Nusku Pistol Skin" = "Скин Пистолета: Нуску"
@@ -22147,6 +21999,45 @@ Okina = "Окина"
 "Old Injuries" = "Застарелые травмы"
 "Old Konderuk" = "Старый Кондерук"
 "Old Men" = "Старейшины"
+"Old War Artillery Base" = "Старая Война: арт. основание"
+"Old War Artillery Generator" = "Старая Война: генератор артиллерии"
+"Old War Artillery Gun" = "Старая Война: арт орудие"
+"Old War Battle Flag" = "Старая Война: боевой флаг"
+"Old War Communication Relay" = "Старая Война: реле связи"
+"Old War Console" = "Старая Война: консоль"
+"Old War Drone Battery" = "Старая Война: батарея дрона"
+"Old War Flood Light" = "Старая Война: прожектор"
+"Old War Grineer Antenna" = "Антенна Гринир Старой Войны"
+"Old War Grineer Battery" = "Старая Война: батарея Гринир"
+"Old War Ladder" = "Старая Война: лестница"
+"Old War Lantern (Handheld)" = "Старая Война: фонарь (ручной)"
+"Old War Lockbox" = "Старая Война: сейф"
+"Old War Platform" = "Старая Война: платформа"
+"Old War Platform Base" = "Старая Война: основание платформы"
+"Old War Relay Antenna" = "Старая Война: антенна реле"
+"Old War Shield Battery" = "Старая Война: батарея щита"
+"Old War Shield Generator" = "Старая Война: генератор щита"
+"Old War Standard Pole" = "Старая Война: жердь"
+"Old War Storage Box" = "Старая Война: ящик для хранения"
+"Old War Storage Crate" = "Старая Война: ящик для хранения"
+"Old War Storage Palette" = "Старая Война: палета для хранения"
+"Old War Stretcher (Folded)" = "Старая Война: носилки (сложенные)"
+"Old War Stretcher (Unfolded)" = "Старая Война: носилки (разложенные)"
+"Old War Stunray (Base)" = "Старая Война: Оглушающий луч (Основание)"
+"Old War Stunray (Emitter)" = "Старая Война: оглушающий луч (излучатель)"
+"Old War Supply Box" = "Старая Война: ящик с припасами"
+"Old War Supply Locker" = "Старая Война: шкафчик с припасами"
+"Old War Tank Trap" = "Старая Война: противотанковая ловушка"
+"Old War Thumper Cowl" = "Старая Война: кожух сотрясателя"
+"Old War Thumper Hammer" = "Старая Война: молот сотрясателя"
+"Old War Thumper Leg" = "Старая Война: нога сотрясателя"
+"Old War Thumper Piston" = "Старая Война: поршень сотрясателя"
+"Old War Thumper Shield" = "Старая Война: щит сотрясателя"
+"Old War Thumper Stabilizer" = "Старая Война: стабилизатор сотрясателья"
+"Old War Thumper Turret" = "Старая Война: турель сотрясателя"
+"Old War Transport" = "Старая Война: транспорт"
+"Old War Trench Support" = "Старая Война: опора окопа"
+"Old War Wall Sconce" = "Старая Война: настенный светильник"
 "OldDirtyDaz Glyph" = "Глиф: OldDirtyDaz"
 Olemedi = "Олемеди"
 Ollie = "Олли"
@@ -22261,7 +22152,6 @@ Onboarding = "Комнаты Адаптации"
 "One Week" = "Одна неделя"
 Onemind = "Симбиоз"
 "Onemind Poster" = "Постер: Симбиоз"
-Ones = "Единицы"
 "Oni Prime Ephemera" = "Эфемера: Они Прайм"
 Onkko = "Онкко"
 "Onkko's Coffer" = "Ларец Онкко"
@@ -23269,7 +23159,6 @@ Pageflight = "Боевой пергамент"
 "Pain Points" = "Болевые точки"
 "Pain Threshold" = "Болевой Порог"
 "Paint Canvas" = "Раскрасить холст"
-"Pair of" = "Пара"
 "Pakal Chest Plate" = "Нагрудник: Пакаль"
 "Pakal Kubrow Armor" = "Броня кубрау: Пакаль"
 "Pakal Leg Guard" = "Наголенники: Пакаль"
@@ -23398,6 +23287,7 @@ Paris = "Парис"
 Parkour = "Паркур"
 "Parotia Syandana" = "Сандана: Паротия"
 Parry = "Парирование"
+"Parry Angle" = "Угол блокирования"
 "Partial Reload" = "Частичная Перезарядка"
 "Particle Accelerator" = "Ускоритель Частиц"
 "Particle Ram" = "Молекулярный Таран"
@@ -23827,6 +23717,7 @@ Planning = "Службы Планирования"
 "Planter (Wooden)" = "Кашпо (деревянное)"
 "Planter Box Foliage (Large)" = "Листва в ящике для растений (большая)"
 "Planter Box Foliage (Small)" = "Листва в ящике для растений (маленькая)"
+"Plantux Color Palette" = "Цветовая палитра «Плантукс»"
 Plasma = "Плазма"
 "Plasma Ammo" = "Плазменные Боеприпасы"
 "Plasma Cloud" = "Облако плазмы"
@@ -24026,6 +23917,7 @@ Praedos = "Прадос"
 "Praesidum Mask" = "Маска: Президум"
 Prageshta = "Прагешта"
 Praghasa = "Прагаса"
+"Praghasa Awakened Scene" = "Сцена пробуждения Прагасы"
 "Praghasa Throne Room Scene" = "Сцена: Тронный зал Прагаса"
 "Pragka Pet Bed" = "Лежак Питомца: Прагка"
 "Pragmatica Signa" = "Сигна: Прагматика"
@@ -24054,6 +23946,7 @@ Preens = "Прихорашивается"
 "Premium Bundles" = "Премиум-комплекты"
 "Premium Offer" = "Премиум-предложение"
 Preparation = "Подготовка"
+"Prepare For Tau" = "Бриско, варфрейм-детектив"
 "Prepare for Duel" = "Приготовьтесь к дуэли"
 "Prepare for the Attack" = "Приготовьтесь к атаке"
 Presentism = "Презентизм"
@@ -24072,6 +23965,7 @@ Preset = "Предустановки"
 "PrettyPoison105 Glyph" = "Глиф: PrettyPoison105"
 "Preview Colors" = "Предпросмотр цветов"
 "Preview Visual Effects Intensity" = "Предпросмотр: Интенсивность визуальных эффектов"
+"Preview Wings" = "Предварительный просмотр крыльев"
 "Previous Camera Target" = "Предыдущая позиция камеры"
 "Previous Power" = "Пред. способность"
 "Previous Weapon" = "Пред. оружие"
@@ -24129,6 +24023,7 @@ Pride = "Гордость"
 "Prime Gold" = "Прайм-Золотой"
 "Prime Grineer" = "Гринир Прайм"
 "Prime Grineer Bolkor" = "Болкор Гринир Прайм"
+"Prime Grineer Communication Tower" = "Вышка связи Гринир Прайм"
 "Prime Grineer Lancer" = "Солдат Гринир Прайм"
 "Prime Grineer Resource Cache" = "Тайник ресурсов Гринир Прайм"
 "Prime Grineer Trapper" = "Захватчик Гринир Прайм"
@@ -24138,7 +24033,7 @@ Pride = "Гордость"
 "Prime Lacquer" = "Лакировка Прайм"
 "Prime Laser Rifle" = "Лазерная винтовка Прайм"
 "Prime Noggle Holiday Gift" = 'Прайм фигурка "Праздничный подарок"'
-"Prime Vanguard Display" = "Дисплей Прайм-авангарда"
+"Prime Vanguard Display" = "Дисплей: Прайм-авангард"
 "Prime Vault" = "Хранилище Прайм"
 "Prime Warframe Defeated" = "Прайм Варфрейм побеждён"
 "Prime Warframe Eliminated" = "Прайм Варфрейм устранён"
@@ -24474,7 +24369,7 @@ Prova = "Прова"
 "Prova Shock-Camo Skin" = "Скин Провы: Шоковый камуфляж"
 "Prova Vandal" = "Прова Вандал"
 "Provide Fish" = "Отдать рыбу"
-"Provide Moonflesh" = "Передать лунную плоть"
+"Provide Moonflesh" = "Seek Wisdom"
 "Provide Servofish" = "Отдать серворыбу"
 Provoke = "Провокация"
 "Provoke Assault" = "Спровоцировать нападение"
@@ -24596,6 +24491,7 @@ Pyrotechnics = "Пиротехника"
 "PyrrhicSerenity Glyph" = "Глиф: PyrrhicSerenity"
 "Pyrus Essence" = "Эссенция Пайраса"
 "QUADRA TABULATOR" = "КВАДРА ТАБУЛЯТОР"
+"QUALITY OF LIFE CHANGES" = "ИЗМЕНЕНИЯ ДЛЯ УДОБСТВА ИГРЫ"
 QUEST = "КВЕСТ"
 "QUEST AVAILABLE: VOX SOLARIS" = "ДОСТУПЕН КВЕСТ: ГЛАС СОЛЯРИС"
 "QUEST COMPLETE" = "КВЕСТ ЗАВЕРШЁН"
@@ -24609,6 +24505,8 @@ QUIT = "ВЫХОД"
 QUITTANCES = "АКЦИИ"
 Qorvex = "Корвекс"
 "Qorvex Agile Animation Set" = "Набор анимаций Корвекса: Проворный"
+"Qorvex Basilica Collection" = "Коллекция Корвекса: Базилика"
+"Qorvex Basilica Glyph" = "Глиф Корвекса «Базилика»"
 "Qorvex Basilica Helmet" = "Шлем Корвекса: Базилика"
 "Qorvex Basilica Skin" = "Скин Корвекса: Базилика"
 "Qorvex Chassis" = "Корвекс: Каркас"
@@ -24811,7 +24709,6 @@ RECORD = "ЗАПИСЬ"
 RECOVERY = "ВОЗВРАЩЕНИЕ"
 "RECOVERY TIME" = "ВРЕМЯ ВОССТАНОВЛЕНИЯ"
 RECRUIT = "ЗАВЕРБОВАТЬ"
-"RED VEIL" = "КРАСНАЯ ВУАЛЬ"
 "RED VEIL FANATIC" = "ФАНАТИК КРАСНОЙ ВУАЛИ"
 REDEEM = "ЗАПРОСИТЬ"
 "REDEEM ALL" = "ИСПОЛЬЗОВАТЬ ВСЕ"
@@ -25020,7 +24917,7 @@ RISES = "ВОЗВЫШАЕТСЯ"
 "RISING ACTION" = "НА ПУТИ К ВЕРШИНАМ"
 RIVEN = "РАЗЛОМЫ"
 "RIVEN DISPOSITION" = "СИНЕРГИЯ С РАЗЛОМОМ"
-"RIVEN MOD SLOTS" = "СЛОТ МОДА РАЗЛОМА"
+"RIVEN MOD SLOT" = "СЛОТ МОДА РАЗЛОМА"
 "RIVEN TRAIT LOCKING" = "БЛОКИРОВКА ХАРАКТЕРИСТИК МОДОВ РАЗЛОМА"
 "RIVEN TRANSMUTE" = "ТРАНСМУТАЦИЯ МОДОВ РАЗЛОМА"
 "RIVEN UNVEILED" = "МОД РАЗЛОМА ОТКРЫТ"
@@ -25153,6 +25050,7 @@ Railjack = "Рэйлджек"
 "Railjack Skin" = "Скин Рейлджека"
 "Railjack Squads" = "Отряды для Рэйлджека"
 "Railjack Summon" = "Вызвать Рэйлджек"
+"Railmaker Honoria" = "Почесть: Создатель монорельса"
 Rain = "Дождь"
 "Rain Drop Splashes" = "Дождь"
 "Rain of Arrows" = "Дождь стрел"
@@ -25248,7 +25146,7 @@ Rare = "Редкий"
 "Rare Orokin Storage Container" = "Редкий контейнер Орокин"
 "Raro Hoard" = "Запас раро"
 "Rashasi Polearm Skin" = "Скин Копья: Расаши"
-Raspos = "Распос"
+Raspos = "РАСПОС"
 Ratel = "Ратель"
 "Rath Kittag Cloak" = "Накидка: Рат Киттаг"
 "Rathbone Handle" = "Рэтбон: Рукоять"
@@ -25658,6 +25556,7 @@ Reparation = "Репарация"
 "Repeller Systems" = "Системы Отражателей"
 "Repercussion Control" = "Контролёр последствий"
 "Rephrax Longsword Skin" = "Скин Одноручного Меча: Рефракс"
+"Replay Cinematic" = "Повторить видеоролик"
 "Replay Incident Archive 2318-H" = "Воспроизвести запись инцидента 2318-H"
 "Replay Mission" = "Переиграть миссию"
 "Replay Tutorial" = "Перепройти обучающую миссию"
@@ -25807,6 +25706,7 @@ Reticle = "Прицел"
 Retraining = "Центра Переподготовки"
 Retribution = "Возмездие"
 "Retribution's Vessel" = "Корабль возмездия"
+"Retributor Honoria" = "Почесть: Воздаятель"
 "Retrieval Failed" = "Сбор данных провален"
 Retrieve = "Сбор трофеев"
 "Retrieve Clem's Grakatas" = "Заполучите Гракаты Клема"
@@ -26113,6 +26013,7 @@ Ris = "Риз"
 "Riven Splicing" = "Комбинирование Разлома"
 "Riven Transmuter" = "Трансмутатор Разлома"
 "Riven Unveiling" = "Открытие Модов Разлома"
+"Rivens are Changing" = "Разломы меняются"
 "River Blue" = "Река-синий"
 "River Run" = "Речной забег"
 "River's Grief" = "Речное Горе"
@@ -26502,7 +26403,6 @@ SEMI = "ПОЛУАВТ."
 SEND = "ОТПРАВИТЬ"
 "SEND GIFT" = "ОТПРАВИТЬ ПОДАРОК"
 SENDER = "ОТПРАВИТЕЛЬ"
-SENTIENT = "ВЛАДЕЮЩИЕ РАЗУМОМ"
 "SENTIENT APPETITE" = "АППЕТИТ ВЛАДЕЮЩИХ РАЗУМОМ"
 "SENTIENT CONTROL" = "КОНТРОЛЬ ВЛАДЕЮЩИХ РАЗУМОМ"
 "SENTIENT CORES" = "ЯДРА ВЛАДЕЮЩИХ РАЗУМОМ"
@@ -26698,6 +26598,7 @@ STANDING = "РЕПУТАЦИЯ"
 STARS = "ЗВЁЗДЫ"
 START = "СТАРТ"
 "START BUILD" = "НАЧАТЬ ПОСТРОЙКУ"
+"START COUNTDOWN" = "НАЧАТЬ ОБРАТНЫЙ ОТСЧЁТ"
 "START GATE" = "СТАРТОВЫЕ ВРАТА"
 "START INFUSION" = "НАЧАТЬ ИНФУЗИЮ"
 "START K-DRIVE RACE" = "НАЧАТЬ ГОНКУ К-ДРАЙВА"
@@ -27441,7 +27342,7 @@ Select = "Выбор"
 Semi-Cloak = "Полу-маскировка"
 "Semi-Pistol Cannonade" = "Канонада: полу-пистолет"
 "Semi-Rifle Cannonade" = "Канонада: полувинтовка"
-"Semi-Shotgun Cannonade" = "Канонада: дробовик"
+"Semi-Shotgun Cannonade" = "Канонада: полуавт. дробовик"
 "Send Error Logs" = "Отправить отчёт об ошибках"
 "Send Join Request" = "Отправить запрос на присоединение"
 "Send Message" = "Отправить сообщение"
@@ -27649,6 +27550,7 @@ Sevagoth = "Севагот"
 "Sevagoth Prime Chassis" = "Севагот Прайм: Каркас"
 "Sevagoth Prime Helmet" = "Шлем Севагота Прайм"
 "Sevagoth Prime Neuroptics" = "Севагот Прайм: Нейрооптика"
+"Sevagoth Prime Pack" = "Набор: Севагот Прайм"
 "Sevagoth Prime Skin" = "Скин Севагота Прайм"
 "Sevagoth Prime Systems" = "Севагот Прайм: Система"
 "Sevagoth Prime's Shadow" = "Тень Севагота Прайм"
@@ -27666,7 +27568,6 @@ Sevagoth = "Севагот"
 Seven = "Семь"
 "Seven Principles" = "Семь принципов"
 "Seven Sirens" = "Семь Сирен"
-Sevens = "Семёрки"
 "Sever Lich Bond" = "Отсечение Связи Лича"
 "Severed Bile Sac" = "Порванная желчная сумка"
 Sey-Taph = "Сей-Таф"
@@ -28141,6 +28042,7 @@ Sirius = "Сириус"
 "Sirius Alone Display" = "Дисплей: Одинокий Сириус"
 "Sirius Helmet" = "Шлем Сириуса"
 "Sirius Skin" = "Скин Сириуса"
+"Sirius vs. Orion Poster" = "Постер: Сириус против Ориона"
 "Sirius' Swaddle Syandana" = "Сандана: Пелёнка Сириуса"
 Sirocco = "Сирокко"
 "Sirocco Amp Skin" = "Скин Усилителя: Сирокко"
@@ -28153,7 +28055,6 @@ Sirocco = "Сирокко"
 "Sisters of Parvos" = "Сёстры Парвоса"
 "Site Manager" = "Менеджер площадки"
 "Situation Critical" = "Критическая ситуация"
-Sixs = "Шестёрки"
 Size = "Размер"
 Skana = "Скана"
 "Skana Conclave Skin" = "Скин Сканы: Конклав"
@@ -28172,6 +28073,9 @@ Skateweed = "Скаторняк"
 "Skaut Skin" = "Скин: Скаут"
 "Skeggin' Out" = "Скеггуем"
 Skeletal = "Скелетистый"
+"Skeleton (Prone)" = "Скелет (лицом вниз)"
+"Skeleton (Sitting)" = "Скелет (сидящий)"
+"Skeleton (Supine)" = "Скелет (лёжа на спине)"
 "Skeletons in the Closet" = "Скелеты в шкафу"
 "Ski Gauss Glyph" = "Глиф: Гаусс На Лыжах"
 Skiajati = "Скиайати"
@@ -28195,7 +28099,6 @@ Sky-Eye = "Око неба"
 "Skylight Arch (8m)" = "Арка светового люка (8 м)"
 Slam = "Удар"
 "Slam Capacitor" = "Ударный Конденсатор"
-"Slam Damage" = "Ударный Урон"
 "Slam Range" = "Дальность Удара"
 "Slam Spikes" = "Ударные шипы"
 Slap = "Слап"
@@ -28713,9 +28616,9 @@ Spilosect = "Спилосект"
 Spin = "Спин"
 "Spinal Core Section" = "Основная Часть Хребта"
 "Spine Splitter" = "Рассекатель Позвоночника"
-"Spinele Prime Earpiece" = "Серьги: Спинель Прайм"
-"Spinele Prime Facial Accessory" = "Украшения для лица: Спинель Прайм"
-"Spinele Prime Oculus" = "Окуляры: Спинель Прайм"
+"Spinele Prime Earpiece" = "Серьги: Шпинель Прайм"
+"Spinele Prime Facial Accessory" = "Украшения для лица: Шпинель Прайм"
+"Spinele Prime Oculus" = "Окуляры: Шпинель Прайм"
 "Spinklat Plant" = "Растение: Спинклет"
 "Spinneret Ephemera" = "Эфемера: Прядильщик"
 Spinnerex = "Спиннерекс"
@@ -29125,7 +29028,6 @@ Strafe = "Шаг в сторону"
 "Strafe Left" = "Шаг влево"
 "Strafe Right" = "Шаг вправо"
 "Strafing Slide" = "Скользящий Обстрел"
-Straight = "Стрит"
 "Straight Hallway" = "Прямой Коридор"
 "Strain Consume" = "Штамм Поглощения"
 "Strain Eruption" = "Штамм Сыпи"
@@ -29215,7 +29117,7 @@ Styanax = "Стинакс"
 "Styanax Ares Helmet" = "Шлем Стинакса: Арес"
 "Styanax Ares Skin" = "Скин Стинакса: Арес"
 "Styanax Chassis" = "Стинакс: Каркас"
-"Styanax Community Display" = "Дисплей сообщества «Стинакс»"
+"Styanax Community Display" = "Дисплей сообщества: Стинакс"
 "Styanax Gallantry Collection" = "Коллекция Стинакса: Галлантри"
 "Styanax Gerousic Helmet" = "Шлем Стинакса: Героусик"
 "Styanax Glyph - Bright" = "Глиф: Стинакс — светлый"
@@ -29228,7 +29130,7 @@ Styanax = "Стинакс"
 "Styanax Noble Animation Set" = "Набор анимаций Стинакса: Статный"
 "Styanax Prex" = "Прекс: Стинакс"
 "Styanax Prime" = "Стинакс Прайм"
-"Styanax Prime Accessories Pack" = "Набор аксессуаров Стинакса Прайм"
+"Styanax Prime Accessories Pack" = "Доступ Куллерво Прайм: Набор Аксессуаров"
 "Styanax Prime Bare Helmet" = "Шлем Стинакса Прайм: Простой"
 "Styanax Prime Chassis" = "Стинакс Прайм: Каркас"
 "Styanax Prime Helmet" = "Шлем Стинакса Прайм"
@@ -29790,7 +29692,7 @@ TO = "В"
 "TO DERELICT" = "В РУИНЫ ОРОКИН"
 "TO DO" = "ЗАДАЧИ"
 "TO EARTH" = "К ЗЕМЛЕ"
-"TO ERIS" = "К ЭРИДЕ"
+"TO ERIS" = "К ЭРИДЕ МОРТЕМ"
 "TO EUROPA" = "К ЕВРОПЕ"
 "TO JUPITER" = "К ЮПИТЕРУ"
 "TO LUA" = "К ЛУА"
@@ -30063,6 +29965,8 @@ Tau = "Тау"
 "Tau Resistance" = "Стойкость Тау"
 "Tau Voyager" = "Путешественник Тау"
 "Tau's Revenge" = "Месть Тау"
+"Taubound Honoria" = "Почесть: Связь с Тау"
+"Taubound Sigil" = "Сигил: Связь с Тау"
 "Tauforged Amber Archon Shard" = "Таукованый янтарный осколок архонта"
 "Tauforged Archon Shard" = "Таукованый осколок архонта"
 "Tauforged Azure Archon Shard" = "Таукованый лазурный осколок архонта"
@@ -30533,6 +30437,7 @@ Tennokai = "Тэннокай"
 "Tennotober 2023 Prex" = "Прекс: Tennotober-2023"
 "Tennotober 2024 Prex" = "Прекс: Tennotober-2024"
 "Tennotober 2025 Prex" = "Прекс: Tennotober-2025"
+"Tennotober 2026 Prex" = "Прекс: Tennotober-2026"
 "Tennotober Prex" = "Прекс: Tennotober"
 "Tenno…" = "Тэнно…"
 Tenora = "Тенора"
@@ -30605,7 +30510,7 @@ Territorial = "Отстаивает свою территорию"
 Tertiary = "Третичное"
 Tertium = "Тертий"
 Teshin = "Тешин"
-"Teshin Community Display" = "Дисплей Сообщества «тешин»"
+"Teshin Community Display" = "Дисплей Сообщества: Тешин"
 "Teshin Dax. " = "Дакс Тешин."
 "Teshin Glyph" = "Глиф: Тешин"
 "Teshin Specter" = "Спектр Тешина"
@@ -30731,6 +30636,7 @@ Thaumica = "Таумик"
 "The Fearful Conspirator" = "Робкий заговорщик"
 "The Fiftieth: Styanax" = "Пятидесятый: Стинакс"
 "The Final Test" = "Заключительный тест"
+"The Final Verdict Honoria" = "Почесть: Окончательный вердикт"
 "The First Dream" = "Первый сон"
 "The Flame of Revolution" = "Пламя Революции"
 "The Fragmented Anchorite" = "Фрагментированный Анахорит"
@@ -30754,6 +30660,7 @@ Thaumica = "Таумик"
 "The Guilty" = "Виновные"
 "The Harbinger of Joy" = "Предвестник радости"
 "The Hard Way" = "Сложный путь"
+"The Haunted Honoria" = "Почесть: Преследуемый"
 "The Hekholder Glyph" = "Глиф: Хекхолдер"
 "The Heretic of Xata" = "Еретик Ксеты"
 "The Hex" = "Гекс"
@@ -30807,6 +30714,7 @@ Thaumica = "Таумик"
 "The Mischievous Pixie" = "Озорная фея"
 "The Mistress of Fear" = "Владычица страха"
 "The Mockery" = "Насмешка"
+"The Moon Killer Honoria" = "Почесть: Лунный убийца"
 "The Mountain Pass" = "Горный Перевал"
 "The Murmur" = "Шёпот"
 "The Navigator Honoria" = "Почесть: Навигатор"
@@ -30883,7 +30791,7 @@ Thaumica = "Таумик"
 "The Steel Path: Derelict" = "Стальной путь: Руины Орокин"
 "The Steel Path: Duviri" = "Стальной Путь: Дувири"
 "The Steel Path: Earth" = "Стальной путь: Земля"
-"The Steel Path: Eris" = "Стальной путь: Эрида"
+"The Steel Path: Eris" = "Стальной Путь: Эрида Мортем"
 "The Steel Path: Europa" = "Стальной путь: Европа"
 "The Steel Path: Jupiter" = "Стальной путь: Юпитер"
 "The Steel Path: Lua" = "Стальной путь: Луа"
@@ -31011,7 +30919,6 @@ Thrag = "Траг"
 Three = "Три"
 "Three Lessons" = "Три Урока"
 "Three of a Kind" = "Три одинаковых"
-Threes = "Тройки"
 "Threshcone Fresh" = "Свежесть зерномола"
 "Threshcone Varna Glyph" = "Глиф: Зерномол Варна"
 "Threshing Grain" = "Зернистая Молотьба"
@@ -31901,7 +31808,6 @@ Twilight = "Сумерки"
 "Twin Vors" = "Воры-близнецы"
 "Twirling Spire" = "Витой Шпиль"
 Twitch = "Рывок"
-"Two Pair of" = "Две пары"
 "Two Tone Sigil" = "Сигил двух тонов"
 "Two for One" = "Два по цене одного"
 "Two of Swords" = "Пара мечей"
@@ -31916,7 +31822,6 @@ Twitch = "Рывок"
 "Two-Seater Couch" = "Двухместный диван"
 Two-Sloops = "Два шлюпа"
 "Twofold Torment" = "Двойное мучение"
-Twos = "Двойки"
 Twt = "Смк"
 "TyFighter559 Glyph" = "Глиф: TyFighter559"
 "Tyana Pass" = "Перевал Тианы"
@@ -31946,6 +31851,7 @@ Tysis = "Тайсис"
 "UI Cursor Sensitivity" = "Чувствительность курсора в интерфейсе"
 "UMBER UNDAZOA FLOOF" = "ПУШИСТИК: БУРАЯ УНДАЗОА"
 "UMBER UNDAZOA TAG" = "ЖЕТОН: БУРАЯ УНДАЗОА"
+UNAFFILIATED = "ОДИНОЧКА"
 UNARMED = "НЕ ИСПОЛЬЗУЕТСЯ"
 UNAVAILABLE = "НЕДОСТУПЕН"
 "UNAVAILABLE ON YOUR PLATFORM" = "НЕ ДОСТУПНО НА ВАШЕЙ ПЛАТФОРМЕ"
@@ -32088,7 +31994,7 @@ Uncommon = "Необычный"
 "Unda Prime Sentinel Wings" = "Крылья стража: Унда Прайм"
 Undazoa = "Ундазоа"
 "Undazoa Call Point" = "Место призыва ундазоа"
-"Undazoa Echo-Lure" = "ЭХО-МАНОК ДЛЯ УНДАЗОИ"
+"Undazoa Echo-Lure" = "Эхо-Манок для Ундазоа"
 "Underbrush Kubrow Gene-Masking Kit" = "Генно-маскирующий набор кубрау: Андербрашский"
 "Underbrush Kubrow Pattern" = "Шаблон меха кубрау: Андербрашский"
 Undercroft = "Подземелье"
@@ -32686,6 +32592,7 @@ Vauban = "Вобан"
 "Vay Hek Nav Coordinate" = "Координаты Вэй Хека"
 "Vay Hek Sigil" = "Сигил: Вэй Хек"
 "Vay Hek Terra Frame" = "Терра-фрэйм Вэй Хека"
+"Vay Hek's Nightmare Honoria" = "Почесть: Кошмар Вэй Хека"
 "Vayas Prime Accessories" = "Прайм-аксессуары для оператора"
 "Vayas Prime Diadem" = "Диадема: Вайя Прайм"
 "Vayas Prime Earpiece" = "Серьги: Вайя Прайм"
@@ -32929,7 +32836,7 @@ Versions = "Версии"
 "Very High" = "Очень высок."
 "Very Low" = "Очень низк."
 Veso = "Весо"
-"Veso Community Display" = "Дисплей Сообщества «весо»"
+"Veso Community Display" = "Дисплей Сообщества: Весо"
 "Veso-R Tennobaum Glyph" = "Глиф: Тэннобаум «Весо-Р»"
 "Vespa Helmet Conversion" = "Конверсия шлема: Веспа"
 "Vesper 77 Barrel" = "Веспер 77: Ствол"
@@ -32937,7 +32844,6 @@ Veso = "Весо"
 "Vesper 77 Receiver" = "Веспер 77: Приёмник"
 "Vesper Relay" = "Реле Vesper"
 "Vesper Strait" = "Ущелье Vesper"
-Vessel = "Судно"
 "Vessel Capillaries" = "Капилляры сосуда"
 "Vestan Moss" = "Вестанов мох"
 "Vestan Moss Decoration" = "Украшение: Вестанов мох"
@@ -32974,7 +32880,7 @@ Victory = "Победа"
 "Victory Plaza" = "Площадь Победы"
 "Victory at Ceres" = "Победа на Церере"
 "Victory at Earth" = "Победа на Земле"
-"Victory at Eris" = "Победа на Эриде"
+"Victory at Eris" = "Победа на Эриде Мортем"
 "Victory at Europa" = "Победа на Европе"
 "Victory at Jupiter" = "Победа на Юпитере"
 "Victory at Mars" = "Победа на Марсе"
@@ -33039,6 +32945,7 @@ Videos = "Видео"
 "View Advanced Music Mixer" = "Посмотреть расширенный музыкальный микшер"
 "View Blueprints and Items" = "Просмотреть чертежи и предметы"
 "View Contributions" = "Показать вклады"
+"View Dev Workshop" = "Ознакомиться с мастерской разработчиков"
 "View Grandmother's Inbox Message" = "Прочитайте сообщение от Бабушки"
 "View Look Link" = "Посмотреть внешний вид"
 "View Mission Progress" = "Показать прогресс миссии"
@@ -33500,6 +33407,7 @@ Voruna = "Воруна"
 "Voruna Prime Armor" = "Броня Воруны Прайм"
 "Voruna Prime Chassis" = "Воруна Прайм: Каркас"
 "Voruna Prime Helmet" = "Шлем Воруны Прайм"
+"Voruna Prime Massacre Glyph" = "Глиф Воруны Прайм: Резня"
 "Voruna Prime Neuroptics" = "Воруна Прайм: Нейрооптика"
 "Voruna Prime Skin" = "Скин Воруны Прайм"
 "Voruna Prime Systems" = "Воруна Прайм: Система"
@@ -33539,7 +33447,7 @@ Vulklok = "Вулклок"
 "Vulnerability Serum" = "Сыворотка уязвимости"
 Vulpaphyla = "Вульпафила"
 "Vulpaphyla Call Point" = "Место призыва вульпафилы"
-"Vulpaphyla Echo-Lure" = "ЭХО-МАНОК ДЛЯ ВУЛЬПАФИЛЫ"
+"Vulpaphyla Echo-Lure" = "Эхо-Манок для Пульмонары"
 "Vulpaphyla Revivification" = "Возрождение Вульпафилы"
 "Vulpine Mask" = "Лисья ухмылка"
 "Vuoto Oculus" = "Окуляры: Вуото"
@@ -33873,7 +33781,6 @@ Weaponsmith = "Оружейник"
 Wed = "Ср"
 "Weekend Event Dethcube Deal" = "Купите куб Смерти в эти выходные!"
 "Weekly Ayatan Treasure Hunt" = "Охота за сокровищами Аятан (еженед.)"
-"Weekly Nightwave Acts Refreshed" = "Задачи Ночной волны были обновлены, Тэнно."
 "Weekly Purchase" = "Еженедельные Покупки"
 "Weeping Wounds" = "Стенающие Раны"
 "Weight Of Justice" = "Тяжесть Правосудия"
@@ -34298,7 +34205,7 @@ Yareli = "Ярели"
 "Yareli Aquablade Sigil" = "Сигил: Акваклинок Ярели"
 "Yareli Batomorpha Helmet" = "Шлем Ярели: Батоморфа"
 "Yareli Chassis" = "Ярели: Каркас"
-"Yareli Community Display" = "Дисплей сообщества «Ярели»"
+"Yareli Community Display" = "Дисплей сообщества: Ярели"
 "Yareli Community Glyph" = "Глиф Сообщества: Ярели"
 "Yareli Glyph - Bright" = "Глиф: Ярели - светлый"
 "Yareli Glyph - Dark" = "Глиф: Ярели - тёмный"
@@ -34813,6 +34720,7 @@ Zhuge = "Чжугэ"
 "Zid-an Sek-eel" = "Зид-ан Сек-ил"
 "Zid-an Uskos" = "Зид-ан Ускос"
 Zioa = "Зиоа"
+"Zioa Vessel Glyph" = "Глиф: Сосуд Зиоа"
 Zip = "Зип"
 Zipfire = "Зипфайр"
 Zipneedle = "Зипнидл"
@@ -34821,7 +34729,7 @@ Zipneedle = "Зипнидл"
 "Zodiac Shred" = "Зодиакальное Кромсание"
 Zodian = "Зодиан"
 Zoff = "Зофф"
-"Zoff & Jeldrin" = "Зофф и Желдрин"
+"Zoff & Jeldrin" = "ЖЕЛДРИН и ЗОФФ"
 Zones = "Зоны"
 Zoning = "Центра Зонирования"
 "Zoological Gardens Scene" = "Сцена: Зоологический парк"
@@ -34851,24 +34759,91 @@ Zymos = "Зимос"
 "[Cross-Platform Player]" = "[Кроссплатформенный игрок]"
 "[Max]" = "[Макс.]"
 "[PENDING]" = "[ОЖИДАНИЕ ОТВЕТА]"
+"[PH] Abductor" = "Ловчий Зумпфа"
+"[PH] Abductor Desc" = "Дазанн — перитский Анарх Дакс, состоящий на службе у Зумпфа. Этот усиленный террор будет нацелен на приоритетные цели, такие как инженеры, и нейтрализует их."
+"[PH] Archer" = "Стрелец Зумпфа"
+"[PH] Archer Desc" = "Дазанн — потомок перитских Даксов-анархов, состоящий на службе у Зумпфа."
+"[PH] Archer Lustratus Desc" = "Дазанн — перитский Анарх Дакс, состоящий на службе у Зумпфа. Этот высокопоставленный воин прошёл специальную подготовку для ведения боя в условиях жестокой перитской песчаной бури. "
+"[PH] Boss Desc" = "Древняя и мощная машина, первоначально использовавшаяся для дробления богатых отложений Лашали. Кига считает, что он может контролировать её, но столетия одинокого труда сделали её непредсказуемой."
+"[PH] Boss Name" = "Древний Сотрясатель"
 "[PH] CONTINUE" = "[PH] ПРОДОЛЖИТЬ"
+"[PH] Clear Neighborhood" = "Избавьтесь от Утопцев"
+"[PH] Criminogenic" = "Рука Мертвеца"
+"[PH] Dandy Addict" = "Утонувший в Разуме: Карадосианец"
+"[PH] Dandy Addict Desc" = "Чёрный дождь одурманивает и богатых, и бедных. Этот несчастный когда-то жил припеваючи, будучи влиятельным человеком из «Последнего цветения», а теперь им движет лишь бессмысленная агрессия."
+"[PH] Defend the Vehicle" = "Защитить конвой"
+"[PH] Defense Stage Completed" = "Этап обороны завершён"
+"[PH] Deposit" = "Пожертвовать"
+"[PH] Deposit Threshold" = "Порог пожертвований"
+"[PH] Description" = "В ознаменование достижения ранга 7 - Легендарный."
 "[PH] Drifter Fists" = "Гулепила: Двигатель"
 "[PH] Drifter Fists Description" = "ГУЛЕПИЛА: ДВИГАТЕЛЬ"
-"[PH] Heavy Attack Damage" = "Урон тяжелой атаки"
+"[PH] Enter Brysko" = "Бриско"
+"[PH] Find the Vehicle" = "Найти конвой"
+"[PH] Heavy Archgun Unit" = "Пробиватель Зумпфа"
+"[PH] High Rollers" = "Крупные игроки"
+"[PH] Interdictor" = "Перехватчик Зумпфа "
+"[PH] Interdictor Desc" = "Являясь примером изобретательности и жестокости Зумпфа, эти подразделения специально созданы для того, чтобы уничтожать ресурсы своих врагов, невзирая на ущерб окружающей среде."
+"[PH] Jeldrin Desc" = "Недовольная своей судьбой, именно Джелдрин убедила своего старшего близнеца поменять их специализацию с портовых надзирателей на контрабандистов. Она умна и уверена в себе, пока ситуация находится под контролем."
+"[PH] Joyride" = "Поездка с ветерком"
 "[PH] Lamp Hazard" = "Рунический компакт"
+"[PH] Medic" = "Фельдшер Зумпфа"
+"[PH] Medic Desc" = "Дазанны — потомки перитских Даксов-Анархов, состоящих на службе у Зумпфа. Эти полевые войны-медики искусны в кровопускании — как для снятия давления в ранах, так и для того, чтобы лишить врагов жизни."
+"[PH] Medicant Addict" = "Утонувший в Разуме: Локордан"
+"[PH] Medicant Addict Desc" = "Чёрный дождь одурманивает и богатых, и бедных. Этот несчастный из самых низов Форнакса теперь жаждет лишь бессмысленного насилия."
+"[PH] Meet the Agent" = "Познакомьтесь с агентом Хунры"
+"[PH] Mounted Dax" = "Кавалерия Зумпфа"
 "[PH] Mounted Dax Arcus" = "Дакс Аркус"
-"[PH] Parry Angle" = "Угол блокирования"
-"[PH] Setup Hint 0" = "Ваша персональная связка Криоколокола применяется в миссии независимо от того, какой Криоколокол был выбран отрядом."
-"[PH] Setup Hint 1" = "Связки миссий изменяют тематику Ледяной связки и добавляют элементы игрового процесса, с которыми можно взаимодействовать."
-"[PH] Setup Hint 2" = "Голосование по миссии начнётся только после того, как все игроки выберут Криоколокол. Перед началом голосования уделите время изучению доступных вариантов и спланируйте своё снаряжение соответствующим образом."
-"[PH] Setup Hint 3" = "Соберитесь у точки побочной цели, чтобы начать выполнение задания. В тексте цели будет указано, чего не хватает игрокам для начала задания."
-"[PH] Slam Damage" = "Урон удара по земле"
-"[PH] Test Key" = "[DEV_ONLY] Test Key"
+"[PH] Mounted Dax Desc" = "Дазанн — перитский Анарх Дакс, состоящий на службе у Зумпфа. Кавалерия Зумпфа — это элитные воины, известные своей скоростью и жестокостью. "
+"[PH] Move On" = "Двигаться дальше"
+"[PH] Ninja" = "Песчаный сталкер Зумпфа"
+"[PH] Ninja Desc" = "Дазанны — потомки перитских Даксов-анархов на службе Зумпфа. Эти убийцы специально обучены обходить уязвимые цели с фланга, а затем бесследно исчезать."
+"[PH] Perita" = "Перита"
+"[PH] Racket" = "Racket"
+"[PH] Racket Macguffin" = "Украденные фишки"
+"[PH] Racket Protection" = "Рэкет"
+"[PH] Ranged Mounted Desc" = "Дазанн — перитский Анарх Дакс, состоящий на службе у Зумпфа. Конные харриеры, предпочитающие выполнять свою кровавую работу на расстоянии. Их дальнобойность и мобильность делают их трудным противником."
+"[PH] Ranged Mounted Unit" = "Ябусаме Зумпфа"
+"[PH] Rubber Duck" = "Перевозчик Глефы"
+"[PH] Swordsman" = "Буши Зумпфа"
+"[PH] Swordsman Desc" = "Дазанны — потомки перитских Даксов-анархов на службе Зумпфа. Они обучены технике владения мечом Даксов, модифицированной с учётом деградации и жестокости Дазаннов."
+"[PH] Swordswoman" = "Буши Зумпфа"
+"[PH] Swordswoman Desc" = "Дазанны — потомки перитских Даксов-анархов на службе Зумпфа. Они обучены технике владения мечом Даксов, модифицированной с учётом деградации и жестокости Дазаннов."
+"[PH] Tau Alkonost" = "Утопец: Алконост"
+"[PH] Tau Alkonost Desc" = """
+Этот садистский приспешник Хунры использует свой похожий на шершня хвост, чтобы обрушивать на своих жертв разрушительные залпы энергии. \r
+\r
+Другие Утопцы восхваляют способность Алконоста проецировать на них щиты во время боя, а также потому, что боятся того, что Алконост может с ними сделать, если они не окажут ему этот жест почитания."""
+"[PH] Tau Brachiolyst" = "Утопец: Брахиолист"
+"[PH] Tau Brachiolyst Desc" = """
+Эти трусливые головорезы атакуют стаей, набрасываясь на своих жертв и пикируя на них. \r
+\r
+В цепочке командования Утопцев Брахиолисты подчиняются Суммулистам, которые их призывают."""
+"[PH] Tau Clotholyst" = "Утопец: Клотолист"
+"[PH] Tau Clotholyst Desc" = "Изначально развившийся для утилизации металлолома, этот Владеющий Разумом был изменён Хунрой и превращён в безжалостного громилу. Теперь он получает удовольствие, вбивая кулаки в любого сородича в Форнаксе, которому не посчастливилось навлечь на себя гнев Хунры."
+"[PH] Tau Fornax Quest" = "Тау"
+"[PH] Tau Lobalyst" = "Утопец: Стевидакт"
+"[PH] Tau Lobalyst Desc" = "Идеально приспособленные для переброски грузов, эти бывшие Перевозчики решили предать своих сородичей. Теперь, превратившись в оружие запугивания и разрушения, они бросают опасные грузы в любого, кого Хунра счёл врагом."
+"[PH] Tau Raknolyst" = "Утопец: Ракнолист"
+"[PH] Tau Russian Roulette" = "[PH] Drowner Russian Roulette (CUT)"
+"[PH] Tau Taknolyst Desc" = """
+Ракнолисты служат Хунре без особой охоты, предпочитают сражаться на расстоянии, отступая перед врагами и создавая локальную ударную волну при угрозе. Их широкие хвосты испускают целительные импульсы, восстанавливая ослабленных бойцов и давая им второй шанс причинить страдания своим сородичам.\r
+\r
+Их архаичные речевые обороты и одержимость Чёрным Дождём могут указывать на более глубокую и нездоровую преданность."""
+"[PH] Tau Vomvalyst" = "Утопец: Вомвалист"
+"[PH] Tau Vomvalyst Desc" = "Собираются везде, где наблюдается высокая концентрация смертоносных Владеющих Разумом, а на Форнаксе они встречаются повсюду. Не враждебны, но опасны как беспилотники, вызывающие подкрепление к месту своего нахождения."
+"[PH] Tau Vulchie" = "Вульчи Форнакса"
+"[PH] Tau Vulchie Desc" = "Остатки мёртвых Владеющих Разумом, оживлённые энергией Эйдолона. Известная опасность Серного Дождя. "
+"[PH] Tau in Sight" = "Тау на горизонте"
+"[PH] The Twins Desc" = "Близнецы, Джелдрин и Зофф, — одни из немногих преступных Владеющих Разумом в Форнаксе, достаточно смелых — или глупых — чтобы бросить вызов Хунре в его же собственной игре, создав конкурирующую сеть поставок Цвета и даже воруя его грузы. Несмотря на периодические поражения как от сил Хунры, так и от Альянса Форнакса, они упорно придерживаются своих целей."
+"[PH] Vehicle Repaired" = "Конвой починен"
 "[PH] Whisper Shot" = "Гулепила: Двигатель"
+"[PH] Zoff Desc" = "Зофф считает своим долгом держать младшего близнеца в узде. Ей приходится заниматься деловой стороной дела, что сделало её жестокой в реалиях преступного мира."
 "[PH][WIP] Energy Regen" = "Страдания Люсинии"
 "[PH][WIP] Staggering Brutality" = "Жестокий призыв"
 "[PH][WIP] Stat Increase" = "Во время скольжения атаки наносят 50 урона электричеством. Когда скольжение заканчивается, запускайте электрический шар, который наносит урон, равный урону, нанесенному во время скольжения. "
 "[PH][WIP] Swift Friction" = "Сила трения"
+"[PH} Archer Lustratus" = "Аркус Зумпфа"
 "[Rank %i]" = "[Ранг %i]"
 "[Replay Cinematic.]" = "[Повторить видеоролик.]"
 "[Select Recipient]" = "[Выберите получателя]"
@@ -34880,7 +34855,8 @@ Zymos = "Зимос"
 "{T}HOST VISITOR" = "{T}ПРИНЯТЬ ПОСЕТИТЕЛЯ"
 "{T}MOVE DECORATION" = "{T}ПЕРЕМЕСТИТЬ УКРАШЕНИЕ"
 "{T}MOVE VISITOR" = "{T}ПЕРЕМЕСТИТЬ ПОСЕТИТЕЛЯ"
-"‘Techrot'" = "«Техрот»"
+"‘Techrot'" = "‘Техрот'"
+"�  □" = "�  □‐"
 
 [ambiguous]
 "(Exhales)" = [
@@ -35085,8 +35061,8 @@ BOUNTY = [
     "Ща вернусь. [Завершить]",
 ]
 "Banshee Threnodia Collection" = [
+    "Звёздная Карта",
     "Коллекция Банши: Тренодия",
-    "Приготовьтесь к Тау",
 ]
 "Battered Thread" = [
     "Пробивная Нить",
@@ -35457,10 +35433,6 @@ Customization = [
     "Изменить",
     "Мастерской Кастомизаций",
 ]
-"Customize Vessel" = [
-    "Кастомизация Сосуда",
-    "Кастомизация Судна",
-]
 Cutter = [
     "Резчик",
     "Резчица",
@@ -35737,6 +35709,10 @@ English = [
 Enthusiastic = [
     "Энтузиаст",
     "Энтузиастка",
+]
+Eris = [
+    "Гибель Эриды",
+    "Эрида Мортем",
 ]
 Evasive = [
     "Уклончивая",
@@ -36148,6 +36124,10 @@ Hypocritical = [
     "Лицемерная",
     "Лицемерный",
 ]
+"ICEBLADE OF NARIN" = [
+    "ЛЕДЯНОЙ КЛИНОК НАРИН",
+    "ТАУ",
+]
 "INFILTRATE ENRICHMENT LABS" = [
     "ПРОНИКНИТЕ В ЛАБОРАТОРИИ ОБОГАЩЕНИЯ",
     "ПРОНИКНУТЬ В ЛАБОРАТОРИИ ОБОГАЩЕНИЯ",
@@ -36160,6 +36140,10 @@ Ice = [
     "Лед",
     "Ледяной",
     "Цвет льда",
+]
+"Iceblade of Narin" = [
+    "Ледяной клинок Нарин",
+    "Новая система: Тау",
 ]
 Idealistic = [
     "Идеалист",
@@ -36197,6 +36181,10 @@ Inattentive = [
     "Инкарнонская форма",
     "Форма Инкарнон",
 ]
+"Increased Weapon Critical Chance" = [
+    "Повышенный шанс критического урона оружием",
+    "Повышенный шанс критического урона оружием.",
+]
 Indecisive = [
     "Нерешительная",
     "Нерешительный",
@@ -36208,10 +36196,6 @@ Independent = [
 Industrious = [
     "Усердная",
     "Усердный",
-]
-Infestation = [
-    "Заражение",
-    "Заражённые",
 ]
 Infested = [
     "Заражённые",
@@ -36961,14 +36945,6 @@ Pushy = [
     "Напористая",
     "Напористый",
 ]
-"QUALITY OF LIFE CHANGES" = [
-    "ИЗМЕНЕНИЯ ДЛЯ УДОБСТВА ИГРЫ",
-    "НОВЫЙ ИГРОВОЙ РЕЖИМ: ЛЕДЯНАЯ СВЯЗКА",
-]
-"Qorvex Basilica Collection" = [
-    "Варфрейм «Нарин»",
-    "Коллекция Корвекса: Базилика",
-]
 "Quaking Touch" = [
     "Сотрясающее Касание",
     "Сотрясающее касание",
@@ -37423,6 +37399,10 @@ Skilled = [
     "Небесная Ветвь",
     "Небесная ветвь",
 ]
+"Slam Damage" = [
+    "Ударный Урон",
+    "Урон удара по земле",
+]
 Sleazy = [
     "Неряшливая",
     "Неряшливый",
@@ -37734,10 +37714,6 @@ Twitchy = [
     "Дерганная",
     "Дерганное",
 ]
-UNAFFILIATED = [
-    "НЕЗАВИСИМЫЕ",
-    "ОДИНОЧКА",
-]
 UNBOUND = [
     "ОТВЯЗАНО",
     "ОТВЯЗАТЬ",
@@ -37822,6 +37798,10 @@ Verbose = [
 "Vesper 77" = [
     "Веспер 77",
     "Веспер-77",
+]
+Vessel = [
+    "Сосуд",
+    "Судно",
 ]
 "View Hex Standing" = [
     "Проверить Репутацию в «Гексе»",
@@ -37982,4 +37962,8 @@ ZOOM = [
 "[Ignore.]" = [
     "[Игнорировать.]",
     "[Игнорировать]",
+]
+"[PH] Defend the Engineer" = [
+    "Защитите инженера Риника",
+    "Защитить инженера Риника",
 ]

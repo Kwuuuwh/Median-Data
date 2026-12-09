@@ -112,6 +112,21 @@ item = "/Lotus/StoreItems/Upgrades/Skins/BrokenFrame/XakuPrimeHelmet"
 how = "bundled"
 
 [[grant]]
+owner = "/Lotus/StoreItems/Powersuits/Brysko/Brysko"
+item = "/Lotus/StoreItems/Powersuits/Brysko/BryskoRevolver"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Powersuits/Brysko/Brysko"
+item = "/Lotus/StoreItems/Powersuits/Brysko/Hound/BryskoHoundSuit"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Powersuits/Brysko/Hound/BryskoHoundSuit"
+item = "/Lotus/StoreItems/Powersuits/Brysko/Hound/BryskoHoundWeapon"
+how = "bundled"
+
+[[grant]]
 owner = "/Lotus/StoreItems/Powersuits/Choir/Choir"
 item = "/Lotus/StoreItems/Powersuits/Choir/ChoirEruptWeapon"
 how = "bundled"
@@ -629,6 +644,11 @@ how = "bundled"
 [[grant]]
 owner = "/Lotus/StoreItems/Powersuits/Paladin/PaladinPrime"
 item = "/Lotus/StoreItems/Upgrades/Skins/Paladin/PaladinPrimeHelmet"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Powersuits/PaxDuviricus/KullervoPrime"
+item = "/Lotus/StoreItems/Types/Items/Titles/KullervoPrimeTitle"
 how = "bundled"
 
 [[grant]]
@@ -1567,6 +1587,11 @@ item = "/Lotus/StoreItems/Upgrades/Skins/Archer/SWYoukaiHelmet"
 how = "bundled"
 
 [[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorA"
+item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeShoulderWristArmor"
+how = "bundled"
+
+[[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/Bard/BardTwitchSkin"
 item = "/Lotus/StoreItems/Upgrades/Skins/Bard/BardTwitchAltHelmet"
 how = "bundled"
@@ -1689,6 +1714,21 @@ how = "bundled"
 [[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/BrokenFrame/XakuDeluxeSkin"
 item = "/Lotus/StoreItems/Upgrades/Skins/BrokenFrame/XakuDeluxeHelmet"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Brysko/BryskoChimeraSkin"
+item = "/Lotus/StoreItems/Types/Items/Emotes/GeminiEmote"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Brysko/BryskoChimeraSkin"
+item = "/Lotus/StoreItems/Types/Items/Emotes/LegendaryBryskoEmote"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Brysko/BryskoChimeraSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Brysko/BryskoChimeraHelmet"
 how = "bundled"
 
 [[grant]]
@@ -2447,6 +2487,11 @@ item = "/Lotus/StoreItems/Upgrades/Skins/Horse/ErsatzHorseTailDefault"
 how = "bundled"
 
 [[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Horse/SumpOrokinHorseBodySkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Horse/SumpDaxHorseTail"
+how = "bundled"
+
+[[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/Hydroid/HydroidDeluxeSuit"
 item = "/Lotus/StoreItems/Upgrades/Skins/Hydroid/HydroidDeluxeHelmet"
 how = "bundled"
@@ -2604,6 +2649,16 @@ how = "bundled"
 [[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/Khora/SWKhoraOiranSkin"
 item = "/Lotus/StoreItems/Upgrades/Skins/Khora/SWKhoraOiranHelmet"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Koumei/KoumeiDeluxeSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Koumei/KoumeiDeluxeAux"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Koumei/KoumeiDeluxeSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet"
 how = "bundled"
 
 [[grant]]
@@ -3597,6 +3652,11 @@ item = "/Lotus/StoreItems/Upgrades/Skins/Operator/Skirts/SkirtAdultCalDeluxe"
 how = "bundled"
 
 [[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Operator/Skirts/SkirtOperatorCatulast"
+item = "/Lotus/StoreItems/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast"
+how = "bundled"
+
+[[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/Operator/Skirts/SkirtOperatorDemonframe"
 item = "/Lotus/StoreItems/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorDemonframe"
 how = "bundled"
@@ -4412,8 +4472,28 @@ item = "/Lotus/StoreItems/Types/Items/Emotes/LegendaryAmirEmote"
 how = "bundled"
 
 [[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/SWShinwaVorunaSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/SWShinwaVorunaArmArmor"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/SWShinwaVorunaSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/SWShinwasVorunaLegAux"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/SWShinwaVorunaSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet"
+how = "bundled"
+
+[[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/SWVorunaKuvaelDrahkaanislSkin"
 item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/SWKuvaelArmArmor"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/SWVorunaKuvaelDrahkaanislSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaKuvaelLegAux"
 how = "bundled"
 
 [[grant]]
@@ -4428,7 +4508,17 @@ how = "bundled"
 
 [[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/VorunaDeluxeSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/VorunaDeluxeSkin"
 item = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/VorunaDeluxeHelmet"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/VorunaDemionnaSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux"
 how = "bundled"
 
 [[grant]]
@@ -4439,6 +4529,11 @@ how = "bundled"
 [[grant]]
 owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/VorunaDemionnaSkin"
 item = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/VorunaDemionnaHelmet"
+how = "bundled"
+
+[[grant]]
+owner = "/Lotus/StoreItems/Upgrades/Skins/Werewolf/VorunaVoidShellSkin"
+item = "/Lotus/StoreItems/Upgrades/Skins/Armor/WarframeDefaults/VorunaVoidshellLegAux"
 how = "bundled"
 
 [[grant]]

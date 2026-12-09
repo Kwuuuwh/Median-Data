@@ -355,11 +355,11 @@ ru = "Победа на Земле"
 
 [phrase."/Lotus/Language/Challenges/Challenge_CompleteEris_Description"]
 en = "Complete all Eris missions"
-ru = "Завершите все миссии на Эриде."
+ru = "Завершите все миссии на Эриде Мортем."
 
 [phrase."/Lotus/Language/Challenges/Challenge_CompleteEris_Name"]
 en = "Victory at Eris"
-ru = "Победа на Эриде"
+ru = "Победа на Эриде Мортем"
 
 [phrase."/Lotus/Language/Challenges/Challenge_CompleteEuropa_Description"]
 en = "Complete all Europa missions"
@@ -4681,6 +4681,17 @@ ru = "???"
 en = "Activate or equip this Riven to reveal its Unveiling Challenge"
 ru = "Активируйте или экипируйте этот мод Разлома, чтобы открыть его новое испытание."
 
+[phrase."/Lotus/Language/Omega/OmegaRerollLockHint"]
+en = """
+Lock a single Riven trait so that it is unchanged when cycled.\r
+\r
+NOTE: The number of positive and negative traits will no longer change when cycled."""
+ru = """
+Зафиксируйте одну характеристику Мода Разлома, чтобы она оставалась неизменной при переключении.\r
+\r
+\r
+ПРИМЕЧАНИЕ: число положительных и отрицательных характеристик больше не будут меняться при изменении."""
+
 [phrase."/Lotus/Language/Omega/OmegaRerollSelectionConfirm"]
 en = "Cycle Riven into current selection?"
 ru = "Создать выбранный мод Разлома?"
@@ -4902,19 +4913,19 @@ en = "Magnetic Damage"
 ru = "Магнитный урон"
 
 [phrase."/Lotus/Language/Omega/VerboseTrait_WeaponMeleeHeavyAttackChargeMod"]
-en = "[PH] Heavy Attack Windup Speed"
+en = "Heavy Attack Windup Speed"
 ru = "Скорость взмахов тяжелых атак"
 
 [phrase."/Lotus/Language/Omega/VerboseTrait_WeaponMeleeHeavyAttackDamageMod"]
-en = "[PH] Heavy Attack Damage"
+en = "Heavy Attack Damage"
 ru = "Урон тяжелой атаки"
 
 [phrase."/Lotus/Language/Omega/VerboseTrait_WeaponMeleeParryAngleMod"]
-en = "[PH] Parry Angle"
+en = "Parry Angle"
 ru = "Угол блокирования"
 
 [phrase."/Lotus/Language/Omega/VerboseTrait_WeaponMeleeSlamDamageMod"]
-en = "[PH] Slam Damage"
+en = "Slam Damage"
 ru = "Урон удара по земле"
 
 [phrase."/Lotus/Language/Omega/VerboseTrait_WeaponRadiationDamageMod"]
@@ -5417,7 +5428,7 @@ ru = "|val|% сопротивления <DT_RADIATION_COLOR>радиации"
 
 [phrase."/Lotus/Language/Upgrades/AvatarDamageResistanceSentientPercentModDesc"]
 en = "|val|% <DT_SENTIENT>Tau Resistance"
-ru = "|val|% сопротивления <DT_SENTIENT>Тау"
+ru = "|val|% сопротивления <DT_SENTIENT_COLOR>Тау"
 
 [phrase."/Lotus/Language/Upgrades/AvatarDodgeSpeedModDesc"]
 en = "|val|% Dodge Speed"
@@ -6447,12 +6458,15 @@ ru = "|val|% шанс сопротивления эффекту <DT_FREEZE_COLOR
 en = """
 +|STAT1|s Combo Duration\r
 +|STAT2|% Fire Rate for Secondary Weapons\r
-<LINE_SEPARATOR>\r
-Melee kills <DT_EXPLOSION_COLOR>Blast and stagger enemies in |STAT4|m"""
-ru = """
-+|STAT1|s Combo Duration\r
-+|STAT2|% Fire Rate for Secondary Weapons\r
 <LINE_SEPARATOR>"""
+ru = """
++|STAT1| с к длительности комбо\r
++|STAT2|% к скорострельности вторичного оружия\r
+<LINE_SEPARATOR>"""
+
+[phrase."/Lotus/Language/Upgrades/FuraxLauncherPartBExplosionDesc"]
+en = "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in |val|m"
+ru = "Убийства в ближнем бою <DT_EXPLOSION_COLOR> взрывают и оглушают врагов в |val|м"
 
 [phrase."/Lotus/Language/Upgrades/FuraxLauncherPartCDesc"]
 en = """
@@ -8614,7 +8628,7 @@ ru = "Ледяное Прикосновение Прайм"
 
 [phrase."/Lotus/Language/Upgrades/ShotgunSemiAutoFantasyModName"]
 en = "Semi-Shotgun Cannonade"
-ru = "Канонада: дробовик"
+ru = "Канонада: полуавт. дробовик"
 
 [phrase."/Lotus/Language/Upgrades/ShotgunStatusDamageDuoModName"]
 en = "Shotgun Elementalist"

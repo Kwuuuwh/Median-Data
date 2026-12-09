@@ -6,16 +6,11 @@ item = "/Lotus/StoreItems/Types/BoosterPacks/EntratiLabsArcanePackAlbrechtsLabor
 name = "Cavia Arcane Collection"
 name_ru = "Коллекция мистификаторов: Кавия"
 rolls = [
-    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnMeleeKill",
-    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CorrosiveMeleePerAbilityCast",
-    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyCritOnRegularMelee",
-    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageForActiveShields",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeProcsSpread",
-    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PermaComboOnFinisher",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PullEnemiesOnMeleeKill",
     "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ReplayLightCritHits",
@@ -108,6 +103,21 @@ rolls = [
     "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityRadiationProcsCreateUniversalOrbsOnKill",
     "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStatusProcsGiveAbilityStrengthAndEfficiency",
     "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStrengthAndCritDamageWhenInvisible",
+]
+
+[[pack]]
+item = "/Lotus/StoreItems/Types/BoosterPacks/EntratiLabsArcanePackJadeShadows"
+name_ru = "Коллекция мистификаторов «Нефритовые тени»"
+rolls = [
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze",
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy",
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock",
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyAttackDamageAndShieldOnShieldBreak",
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor",
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal",
+    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryColdOnPuncture",
+    "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityEfficiencyOnAbilityObjectCreation",
+    "/Lotus/Upgrades/CosmeticEnhancers/Utility/ConvergeRadialAttackOnAim",
 ]
 
 [[pack]]
